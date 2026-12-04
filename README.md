@@ -1,2 +1,16 @@
-# court-atlas-ledger
-Public basketball prediction ledger for The Court Atlas.
+# The Court Atlas forecast ledger
+
+This repository records The Court Atlas basketball forecasts and their later results. The website is at https://thecourtatlas.com. Forecasts are estimates, not guarantees.
+
+- `ledger.json` contains statistical forecasts, hashes, grading and appended dispositions.
+- `ledger.csv` provides a tabular view of the same statistical records.
+- `records/<record-id>.json` contains the original statistical forecast in canonical JSON.
+- `ai.json` contains a separate NBA AI panel and its derived scores. Historical pilot records are excluded.
+- `ai-records/<record-id>.json` contains each original live AI forecast. These records do not change the statistical forecast.
+- `SHA256SUMS` lists checksums of exported data files. Run `python3 verify.py` to check files and forecast hashes without installing dependencies.
+
+Canonical JSON uses UTF-8, sorted object keys, no whitespace between tokens, and unescaped Unicode. SHA-256 covers those original bytes. Grading and corrections are appended separately; original forecasts are not rewritten. Early (T−24h) and NBA final (T−60m) are separate horizons. Missed deadlines do not produce retrospective forecasts.
+
+A hash proves that bytes match a recorded digest. It does not independently prove when a prediction became public; repository commit history is separate publication evidence. Match cancellations, time changes and result corrections remain visible in the exported record.
+
+Public forecast data is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Attribution: **The Court Atlas**, with a link to this repository or the website. Raw source feeds, credentials, private operational data and messages are not included or licensed by this repository. The verification script is provided under the MIT license stated in its header.
