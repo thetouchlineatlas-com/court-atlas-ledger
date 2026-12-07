@@ -3099,7 +3099,22 @@
       "snapshot_ids": [
         "ec724d7325844876a4d322d0c4cf6e51"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 105,
+          "brier": 0.20647936000000003,
+          "graded_at": "2026-12-07T21:33:14.676642Z",
+          "home_score": 84,
+          "includes_overtime": true,
+          "lock_id": "20911eaf567d41509b9e73141813ea36",
+          "log_loss": 0.6058691724528847,
+          "margin_abs_error": 20.83,
+          "realm": "live",
+          "result_revision": "964c64ed6ad2f7eda7b6878f0b779f94d860a5d66cacea33886edd4f3742cf49",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
