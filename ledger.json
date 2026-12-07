@@ -382,6 +382,19 @@
           "result_revision": "26fe228cbbb5cf79cf09941e59bb240d8d2df8fd80fc6cac1c62588666c46962",
           "supersedes_grade": null,
           "y": 1
+        },
+        {
+          "away_score": 75,
+          "brier": 0.30758115999999996,
+          "graded_at": "2026-12-07T13:39:12.820538Z",
+          "home_score": 94,
+          "includes_overtime": true,
+          "lock_id": "6fea7b2a915f97249cfc396a1de06ab6",
+          "log_loss": 0.8087825241588698,
+          "realm": "live",
+          "result_revision": "142a70420adf810431ea473f6507b32c5f2b4c95221e5946fe024189b6f27aa5",
+          "supersedes_grade": "a626506f10989f0a86d347ad2578b8836680a330bc2a8acee50ff099f0ca269f",
+          "y": 1
         }
       ],
       "dispositions": []
@@ -5591,5 +5604,19 @@
       "dispositions": []
     }
   ],
-  "corrections": []
+  "corrections": [
+    {
+      "lock_id": "6fea7b2a915f97249cfc396a1de06ab6",
+      "event_id": "event:lnb:30141",
+      "league": "lnb",
+      "kind": "result_correction",
+      "at": "2026-12-07T13:39:12.820655Z",
+      "audit_seq": 48717,
+      "audit_sha256": "c0511aaf290e5158209733c52a4c8af5a151c588ffe1b50a6597157a474d687d",
+      "home_score": 94,
+      "away_score": 75,
+      "supersedes_grade": "a626506f10989f0a86d347ad2578b8836680a330bc2a8acee50ff099f0ca269f",
+      "result_revision": "142a70420adf810431ea473f6507b32c5f2b4c95221e5946fe024189b6f27aa5"
+    }
+  ]
 }
