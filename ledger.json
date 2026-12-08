@@ -5563,7 +5563,22 @@
       "snapshot_ids": [
         "c36189a22b234a5ab0502c50b63e2487"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 81,
+          "brier": 0.15776784,
+          "graded_at": "2026-12-08T21:34:08.231388Z",
+          "home_score": 84,
+          "includes_overtime": true,
+          "lock_id": "ef260ba91f8ca36ca2700040eab1af46",
+          "log_loss": 0.5061698122297966,
+          "margin_abs_error": 2.34,
+          "realm": "live",
+          "result_revision": "6374a9205b447ae33c891c17e2cee2508f07cfe201bbf39ace7957c42c589369",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -5603,7 +5618,21 @@
       "snapshot_ids": [
         "b00e2ee24d0c4ea8b807b5e1d33d90cf"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 84,
+          "brier": 0.53319204,
+          "graded_at": "2026-12-08T21:34:08.226873Z",
+          "home_score": 92,
+          "includes_overtime": true,
+          "lock_id": "cc5d54756658dd527cd74b5a9ebf45c3",
+          "log_loss": 1.3100743352084816,
+          "realm": "live",
+          "result_revision": "367f123d429a96bd9c2bfcfe9af5735971ca6c17b2922f7d506131d41799f2af",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -5644,7 +5673,22 @@
       "snapshot_ids": [
         "e3b8256341fa4c10b07e933f92b3cd55"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 71,
+          "brier": 0.08328995999999998,
+          "graded_at": "2026-12-08T21:34:08.230735Z",
+          "home_score": 92,
+          "includes_overtime": true,
+          "lock_id": "51fd7ea0ea689405fe5fffdb7b33a172",
+          "log_loss": 0.34052041946778216,
+          "margin_abs_error": 15.5,
+          "realm": "live",
+          "result_revision": "887683718b10c7d351ea50cc39301568f2559be7165252df8187a459f4a750e1",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -5685,7 +5729,22 @@
       "snapshot_ids": [
         "c36189a22b234a5ab0502c50b63e2487"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 93,
+          "brier": 0.24314761,
+          "graded_at": "2026-12-08T21:34:08.232081Z",
+          "home_score": 107,
+          "includes_overtime": true,
+          "lock_id": "5d6208640255586534e332462fc2509f",
+          "log_loss": 0.6794415335038333,
+          "margin_abs_error": 14.45,
+          "realm": "live",
+          "result_revision": "a4f71a354c3a9f5feea596bf167501084b67fe04d7a52f1add323a60daa6c0fd",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -5726,7 +5785,22 @@
       "snapshot_ids": [
         "e3b8256341fa4c10b07e933f92b3cd55"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 95,
+          "brier": 0.44342281000000006,
+          "graded_at": "2026-12-08T21:34:08.230124Z",
+          "home_score": 81,
+          "includes_overtime": true,
+          "lock_id": "8acd274603355ddc8d0bfdd7f3f24e60",
+          "log_loss": 1.0963149296194263,
+          "margin_abs_error": 18.56,
+          "realm": "live",
+          "result_revision": "84fa8895e767b6b041300e153092f78a55ee89f54d8992493852fcbb28e2aa24",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -5767,7 +5841,22 @@
       "snapshot_ids": [
         "c36189a22b234a5ab0502c50b63e2487"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 98,
+          "brier": 0.18645124000000002,
+          "graded_at": "2026-12-08T21:34:08.232689Z",
+          "home_score": 84,
+          "includes_overtime": true,
+          "lock_id": "69472e9480a37eb1b308018cf81e3d28",
+          "log_loss": 0.5652818095620494,
+          "margin_abs_error": 13.27,
+          "realm": "live",
+          "result_revision": "c1f974a202ea25ddb36faef6fa606e04e9baca48d89f309f66f72d0cb03dfa4f",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
