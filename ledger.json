@@ -8527,6 +8527,221 @@
       ],
       "grades": [],
       "dispositions": []
+    },
+    {
+      "id": "2867904e25cfcd68557abf6b200d32cf",
+      "sha256": "2867904e25cfcd68557abf6b200d32cffb96a9aed91caa39d991be3d15e49067",
+      "created_at": "2026-12-09T15:33:42.456251Z",
+      "cutoff": "2026-12-09T15:33:42.456242Z",
+      "deadline": "2026-12-09T19:45:00.000000Z",
+      "draft_id": "99c9324a2e8a95ffa58a33c977099825260eed6b55bcf7c806a35c4d3b410c94",
+      "event_id": "event:euroleague:E2026_154",
+      "event_revision": "ad95e311465602faf1003a8e8965724e1a84324dd8652b400f68f50c8fc97b35",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-09T15:33:42.456014Z",
+          "event_id": "event:euroleague:E2026_154",
+          "p_home": 0.3985148514851485,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "0365680a033f4017b214602843dcf246",
+            "c4e32e284b564302a64dd818af52ebce",
+            "e514bad211f84bcea5f5ad0cbe337b48"
+          ],
+          "source_count": 7,
+          "sources": [
+            {
+              "away_id": "team:club:real-madrid",
+              "event_id": "event:euroleague:E2026_154",
+              "home_id": "team:club:paris-basketball",
+              "league": "euroleague",
+              "milestone_id": "0086d2d5-463a-5256-a367-4ed06274c46b",
+              "observed_at": "2026-12-09T15:33:42.018086Z",
+              "p_home": 0.4,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "0365680a033f4017b214602843dcf246",
+                "c4e32e284b564302a64dd818af52ebce"
+              ],
+              "source_event_id": "KXEUROLEAGUEGAME-26DEC101445RMAPAR",
+              "source_start_utc": "2026-12-10T19:45:00.000000Z",
+              "start_utc": "2026-12-10T19:45:00.000000Z",
+              "transport": "kalshi"
+            },
+            {
+              "away_id": "team:club:real-madrid",
+              "event_id": "event:euroleague:E2026_154",
+              "home_id": "team:club:paris-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-09T15:33:42.448748Z",
+              "p_home": 0.39698492462311563,
+              "provider": "fanduel",
+              "provider_updated_at": "2026-12-09T15:33:02Z",
+              "snapshot_ids": [
+                "e514bad211f84bcea5f5ad0cbe337b48"
+              ],
+              "source_event_id": "6cb1e16fb43986d2b718c04cfc34a865",
+              "source_start_utc": "2026-12-10T19:45:00.000000Z",
+              "start_utc": "2026-12-10T19:45:00.000000Z",
+              "total_line": 186.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:club:real-madrid",
+              "event_id": "event:euroleague:E2026_154",
+              "home_id": "team:club:paris-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-09T15:33:42.448748Z",
+              "p_home": 0.38118811881188125,
+              "provider": "betmgm",
+              "provider_updated_at": "2026-12-09T15:32:01Z",
+              "snapshot_ids": [
+                "e514bad211f84bcea5f5ad0cbe337b48"
+              ],
+              "source_event_id": "6cb1e16fb43986d2b718c04cfc34a865",
+              "source_start_utc": "2026-12-10T19:45:00.000000Z",
+              "start_utc": "2026-12-10T19:45:00.000000Z",
+              "total_line": 186.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:club:real-madrid",
+              "event_id": "event:euroleague:E2026_154",
+              "home_id": "team:club:paris-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-09T15:33:42.448748Z",
+              "p_home": 0.393939393939394,
+              "provider": "betrivers",
+              "provider_updated_at": "2026-12-09T15:32:30Z",
+              "snapshot_ids": [
+                "e514bad211f84bcea5f5ad0cbe337b48"
+              ],
+              "source_event_id": "6cb1e16fb43986d2b718c04cfc34a865",
+              "source_start_utc": "2026-12-10T19:45:00.000000Z",
+              "start_utc": "2026-12-10T19:45:00.000000Z",
+              "total_line": 186.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:club:real-madrid",
+              "event_id": "event:euroleague:E2026_154",
+              "home_id": "team:club:paris-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-09T15:33:42.448748Z",
+              "p_home": 0.40703517587939697,
+              "provider": "draftkings",
+              "provider_updated_at": "2026-12-09T15:32:53Z",
+              "snapshot_ids": [
+                "e514bad211f84bcea5f5ad0cbe337b48"
+              ],
+              "source_event_id": "6cb1e16fb43986d2b718c04cfc34a865",
+              "source_start_utc": "2026-12-10T19:45:00.000000Z",
+              "start_utc": "2026-12-10T19:45:00.000000Z",
+              "total_line": 186.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:club:real-madrid",
+              "event_id": "event:euroleague:E2026_154",
+              "home_id": "team:club:paris-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-09T15:33:42.448748Z",
+              "p_home": 0.3985148514851485,
+              "provider": "betonlineag",
+              "provider_updated_at": "2026-12-09T15:32:31Z",
+              "snapshot_ids": [
+                "e514bad211f84bcea5f5ad0cbe337b48"
+              ],
+              "source_event_id": "6cb1e16fb43986d2b718c04cfc34a865",
+              "source_start_utc": "2026-12-10T19:45:00.000000Z",
+              "start_utc": "2026-12-10T19:45:00.000000Z",
+              "total_line": 186.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:club:real-madrid",
+              "event_id": "event:euroleague:E2026_154",
+              "home_id": "team:club:paris-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-09T15:33:42.448748Z",
+              "p_home": 0.3985148514851485,
+              "provider": "lowvig",
+              "provider_updated_at": "2026-12-09T15:33:32Z",
+              "snapshot_ids": [
+                "e514bad211f84bcea5f5ad0cbe337b48"
+              ],
+              "source_event_id": "6cb1e16fb43986d2b718c04cfc34a865",
+              "source_start_utc": "2026-12-10T19:45:00.000000Z",
+              "start_utc": "2026-12-10T19:45:00.000000Z",
+              "total_line": 186.5,
+              "transport": "odds-api"
+            }
+          ],
+          "start_utc": "2026-12-10T19:45:00.000000Z",
+          "status": "available",
+          "total_line": 186.5
+        }
+      },
+      "league": "euroleague",
+      "locked_at": "2026-12-09T15:33:42.458014Z",
+      "margin_home": -1.34,
+      "model": "v1.5-2026-12",
+      "p_away": 0.5003,
+      "p_home": 0.4997,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-10T19:45:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "0365680a033f4017b214602843dcf246",
+        "7a87ecf65bb54bfbbc0102ea46e2e5c0",
+        "c4e32e284b564302a64dd818af52ebce",
+        "e514bad211f84bcea5f5ad0cbe337b48"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "4b73e091c79ab2e51e8616628b4ae242",
+      "sha256": "4b73e091c79ab2e51e8616628b4ae242eda7d6a6b1512936a0ae2573deb0da17",
+      "created_at": "2026-12-09T15:33:42.459546Z",
+      "cutoff": "2026-12-09T15:33:42.459537Z",
+      "deadline": "2026-12-09T20:00:00.000000Z",
+      "draft_id": "c13ff3c7d2e4f548f73a11eb80fb2bd7ad5526bd70f5979e3afee638b384d09b",
+      "event_id": "event:acb:105471",
+      "event_revision": "e62765e2891d19deaf48cf805cee64fae3ae0ba01434920374f66939115a272d",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-09T15:33:42.459514Z",
+          "event_id": "event:acb:105471",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "start_utc": "2026-12-10T20:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "acb",
+      "locked_at": "2026-12-09T15:33:42.460523Z",
+      "model": "v1.5-2026-12",
+      "p_away": 0.39780000000000004,
+      "p_home": 0.6022,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-10T20:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "8157e3f74cca4f6a8591ecfc85184201"
+      ],
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
