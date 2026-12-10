@@ -11644,6 +11644,111 @@
       ],
       "grades": [],
       "dispositions": []
+    },
+    {
+      "id": "79ef21b61acda8ae7f5f31a2633de420",
+      "sha256": "79ef21b61acda8ae7f5f31a2633de42070e18ae94d88f78e512c1d29d79b4cf4",
+      "created_at": "2026-12-10T15:33:52.687058Z",
+      "cutoff": "2026-12-10T15:33:52.687046Z",
+      "deadline": "2026-12-10T19:45:00.000000Z",
+      "draft_id": "263079a9838da461b8e98916ce0d1f417e46111ea5e96975ae81a03bcbde5a3c",
+      "event_id": "event:euroleague:E2026_159",
+      "event_revision": "fa5754f47a561ca8e823936603c0567f0febc5ddafbc4f1c36de31afd5ea85bd",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-10T15:33:52.686837Z",
+          "event_id": "event:euroleague:E2026_159",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "0c8e507a3ee541949b2d762fefd012ca",
+            "0c913e0095c74d18844231d2f06325c0"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:club:barcelona",
+              "event_id": "event:euroleague:E2026_159",
+              "home_id": "team:club:partizan",
+              "league": "euroleague",
+              "milestone_id": "134a1f23-6af3-51c1-9be1-e127e16c14d8",
+              "observed_at": "2026-12-10T15:33:52.411533Z",
+              "p_home": 0.6865671641791045,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "0c913e0095c74d18844231d2f06325c0",
+                "0c8e507a3ee541949b2d762fefd012ca"
+              ],
+              "source_event_id": "KXEUROLEAGUEGAME-26DEC111445FCBKPB",
+              "source_start_utc": "2026-12-11T19:45:00.000000Z",
+              "start_utc": "2026-12-11T19:45:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "start_utc": "2026-12-11T19:45:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "euroleague",
+      "locked_at": "2026-12-10T15:33:52.688695Z",
+      "margin_home": 3.58,
+      "model": "v1.5-2026-12",
+      "p_away": 0.3668,
+      "p_home": 0.6332,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-11T19:45:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "0c8e507a3ee541949b2d762fefd012ca",
+        "0c913e0095c74d18844231d2f06325c0",
+        "f707fb9125a14bd1bb17498f35a0e0ba"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "3abdc7bfe1fab15901c4331a5df8e0fe",
+      "sha256": "3abdc7bfe1fab15901c4331a5df8e0fe6fe1052d5bd5314fb8cdd1f06ee9d1f9",
+      "created_at": "2026-12-10T15:33:52.690167Z",
+      "cutoff": "2026-12-10T15:33:52.690160Z",
+      "deadline": "2026-12-10T20:00:00.000000Z",
+      "draft_id": "7a4bc7cdac1b16562d049ffb24b45766269901699e35c185df29e42aa8c5b68a",
+      "event_id": "event:acb:105473",
+      "event_revision": "e46a21eea1181ab4ca37f00f523a2fe52cab8cea668830fdb617698df4bd12ba",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-10T15:33:52.690140Z",
+          "event_id": "event:acb:105473",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "start_utc": "2026-12-11T20:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "acb",
+      "locked_at": "2026-12-10T15:33:52.691274Z",
+      "model": "v1.5-2026-12",
+      "p_away": 0.19069999999999998,
+      "p_home": 0.8093,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-11T20:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "199486a3806144a1bc45355324964925"
+      ],
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
