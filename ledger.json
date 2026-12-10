@@ -8743,7 +8743,22 @@
         "a2788554963b4b75bdba0c0d415c5cf0",
         "e4bc931752fa44f785c3021867e6dc9f"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 117,
+          "brier": 0.56881764,
+          "graded_at": "2026-12-10T23:33:22.927409Z",
+          "home_score": 104,
+          "includes_overtime": true,
+          "lock_id": "2ba623cd7175a7c32ca21e91a281c13b",
+          "log_loss": 1.4032370818502025,
+          "margin_abs_error": 21.880000000000003,
+          "realm": "live",
+          "result_revision": "8703194151f79ca26c5cc46e4d36e42fe93f5b2608dea263a8336ec222666b5d",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -8998,7 +9013,22 @@
         "c4e32e284b564302a64dd818af52ebce",
         "e514bad211f84bcea5f5ad0cbe337b48"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 75,
+          "brier": 0.25030009,
+          "graded_at": "2026-12-10T23:33:22.925523Z",
+          "home_score": 80,
+          "includes_overtime": true,
+          "lock_id": "2867904e25cfcd68557abf6b200d32cf",
+          "log_loss": 0.6937473606319777,
+          "margin_abs_error": 6.34,
+          "realm": "live",
+          "result_revision": "c1ea4bd43b9ebd835248b39efb4561470caf1f3aa64a0c403d1bb30a4c859360",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -9038,7 +9068,21 @@
       "snapshot_ids": [
         "8157e3f74cca4f6a8591ecfc85184201"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 77,
+          "brier": 0.15824484000000003,
+          "graded_at": "2026-12-10T23:33:22.928187Z",
+          "home_score": 85,
+          "includes_overtime": true,
+          "lock_id": "4b73e091c79ab2e51e8616628b4ae242",
+          "log_loss": 0.5071656629345037,
+          "realm": "live",
+          "result_revision": "51e65465acc6bc8aa40f7d3e84b7a5e4dd35713c3b4438302048a0576d8a0258",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
