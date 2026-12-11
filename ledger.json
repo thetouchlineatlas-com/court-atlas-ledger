@@ -11648,7 +11648,22 @@
         "69ea1014a375455787b7223340961d50",
         "7a87ecf65bb54bfbbc0102ea46e2e5c0"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 82,
+          "brier": 0.07463824,
+          "graded_at": "2026-12-11T19:33:07.510986Z",
+          "home_score": 103,
+          "includes_overtime": true,
+          "lock_id": "07a757d385309e55c812285f9003b289",
+          "log_loss": 0.3191039424601209,
+          "margin_abs_error": 14.85,
+          "realm": "live",
+          "result_revision": "28fae7a8e70338a69f9a8bf9913ca3179839af4115f84d546109e6b24948353c",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
