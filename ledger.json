@@ -14848,7 +14848,21 @@
       "snapshot_ids": [
         "b9db7637760f47acbea0d44da803d3ec"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 81,
+          "brier": 0.17230801,
+          "graded_at": "2026-12-12T19:33:43.419613Z",
+          "home_score": 87,
+          "includes_overtime": true,
+          "lock_id": "a3c6b2f5bba62511895985c561e8d541",
+          "log_loss": 0.536314386533157,
+          "realm": "live",
+          "result_revision": "06fd5519b5f9ac10a3761edd703e7ccb21ac893443366b1dc524b80f55174296",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -14888,7 +14902,21 @@
       "snapshot_ids": [
         "b9db7637760f47acbea0d44da803d3ec"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 107,
+          "brier": 0.64545156,
+          "graded_at": "2026-12-12T19:33:43.420794Z",
+          "home_score": 102,
+          "includes_overtime": true,
+          "lock_id": "b8948462de429fbb8b52fa11a5091094",
+          "log_loss": 1.626584071269071,
+          "realm": "live",
+          "result_revision": "b3107713aa6e59ea0e1d20cabf9546c6bae5d0e9262611ca2634dbd93297cd93",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -17630,6 +17658,190 @@
       "snapshot_ids": [
         "b9db7637760f47acbea0d44da803d3ec"
       ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "af5335a50b7e16907999bd4efba2d42f",
+      "sha256": "af5335a50b7e16907999bd4efba2d42f00c856d35ff1ffbb8c117e1a705de6d6",
+      "created_at": "2026-12-12T19:33:43.391665Z",
+      "cutoff": "2026-12-12T19:33:43.391653Z",
+      "deadline": "2026-12-12T20:00:00.000000Z",
+      "draft_id": "18c93f8602dccc8de819615cd92d77ca446a10e9aa95d492abda5663886fd047",
+      "event_id": "event:espn-nba:401910098",
+      "event_revision": "897bc7bb7dabd7bd6e437ef6f7d5270f8f082a7746057cccff48da571a07d0f9",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 0.0,
+            "players": []
+          },
+          "delta_logit": 0.0,
+          "home": {
+            "loss": 0.0,
+            "players": []
+          },
+          "pending": [
+            "Boston Celtics",
+            "Brooklyn Nets"
+          ],
+          "ready": false,
+          "report": {
+            "published_utc": "2026-12-12T19:30:00Z",
+            "snapshot_id": "af4de35c875342bab0826be71f710e8c",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_02_30PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": -10.5,
+        "market": {
+          "captured_at": "2026-12-12T19:33:43.391486Z",
+          "event_id": "event:espn-nba:401910098",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "3697d24426ec4276aac2de62999206a2",
+            "980c691f6b2a4f5d9f85108ce08104a4"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:2",
+              "event_id": "event:espn-nba:401910098",
+              "home_id": "team:espn-nba:17",
+              "league": "nba",
+              "milestone_id": "59e41a0e-61f5-5f0b-9ccf-a2c4e1e5a0ff",
+              "observed_at": "2026-12-12T19:33:42.819817Z",
+              "p_home": 0.24875621890547267,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "980c691f6b2a4f5d9f85108ce08104a4",
+                "3697d24426ec4276aac2de62999206a2"
+              ],
+              "source_event_id": "KXNBAGAME-26DEC13BOSBKN",
+              "source_start_utc": "2026-12-13T20:00:00.000000Z",
+              "start_utc": "2026-12-13T20:00:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-13T20:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        },
+        "p_home_elo": 0.2066
+      },
+      "league": "nba",
+      "locked_at": "2026-12-12T19:33:43.394334Z",
+      "margin_home": -10.5,
+      "model": "v1.5-2026-12",
+      "p_away": 0.7934,
+      "p_home": 0.2066,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-13T20:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "3697d24426ec4276aac2de62999206a2",
+        "980c691f6b2a4f5d9f85108ce08104a4",
+        "af4de35c875342bab0826be71f710e8c",
+        "cf1e39b2afc34766a0d1e8c86f1ae560"
+      ],
+      "total_points": 216.8,
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "e33e36146595c690785a72b44da6d23b",
+      "sha256": "e33e36146595c690785a72b44da6d23b5c66ad93f9e30f093b97b95fa3429a74",
+      "created_at": "2026-12-12T19:33:43.396268Z",
+      "cutoff": "2026-12-12T19:33:43.396260Z",
+      "deadline": "2026-12-12T20:30:00.000000Z",
+      "draft_id": "68ff2f1468d967c4424a685ce8608e1da0ea4bea27786f2dfa164b72ec4dd456",
+      "event_id": "event:espn-nba:401910099",
+      "event_revision": "f978ffcdfd0389ac0598416e6805685c7ec8ca2f8a66bdbc42cdac9fb598f1ab",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 0.0,
+            "players": []
+          },
+          "delta_logit": 0.0,
+          "home": {
+            "loss": 0.0,
+            "players": []
+          },
+          "pending": [
+            "Oklahoma City Thunder",
+            "Toronto Raptors"
+          ],
+          "ready": false,
+          "report": {
+            "published_utc": "2026-12-12T19:30:00Z",
+            "snapshot_id": "af4de35c875342bab0826be71f710e8c",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_02_30PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": 2.12,
+        "market": {
+          "captured_at": "2026-12-12T19:33:43.396165Z",
+          "event_id": "event:espn-nba:401910099",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "3697d24426ec4276aac2de62999206a2",
+            "980c691f6b2a4f5d9f85108ce08104a4"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:28",
+              "event_id": "event:espn-nba:401910099",
+              "home_id": "team:espn-nba:25",
+              "league": "nba",
+              "milestone_id": "6844f2f3-c91f-54d5-8ef9-ca9c06d1b793",
+              "observed_at": "2026-12-12T19:33:42.819817Z",
+              "p_home": 0.6485148514851485,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "980c691f6b2a4f5d9f85108ce08104a4",
+                "3697d24426ec4276aac2de62999206a2"
+              ],
+              "source_event_id": "KXNBAGAME-26DEC13TOROKC",
+              "source_start_utc": "2026-12-13T20:30:00.000000Z",
+              "start_utc": "2026-12-13T20:30:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-13T20:30:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        },
+        "p_home_elo": 0.5623
+      },
+      "league": "nba",
+      "locked_at": "2026-12-12T19:33:43.397279Z",
+      "margin_home": 2.12,
+      "model": "v1.5-2026-12",
+      "p_away": 0.4377,
+      "p_home": 0.5623,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-13T20:30:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "3697d24426ec4276aac2de62999206a2",
+        "980c691f6b2a4f5d9f85108ce08104a4",
+        "af4de35c875342bab0826be71f710e8c",
+        "cf1e39b2afc34766a0d1e8c86f1ae560"
+      ],
+      "total_points": 223.7,
       "grades": [],
       "dispositions": []
     }
