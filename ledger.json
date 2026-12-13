@@ -17748,7 +17748,21 @@
       "snapshot_ids": [
         "b9db7637760f47acbea0d44da803d3ec"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 95,
+          "brier": 0.05017599999999999,
+          "graded_at": "2026-12-13T19:33:25.752889Z",
+          "home_score": 99,
+          "includes_overtime": true,
+          "lock_id": "72d90f786eda59dc011738c7e5ee7162",
+          "log_loss": 0.25360275879891825,
+          "realm": "live",
+          "result_revision": "e81967465a50c87d79696f4d7e950829bc9c61048b341e1d571969cda17a1c51",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -17789,7 +17803,21 @@
       "snapshot_ids": [
         "215422f42c7446a4bd8a1c7e8fbcb384"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 106,
+          "brier": 0.06990736000000002,
+          "graded_at": "2026-12-13T19:33:25.750431Z",
+          "home_score": 76,
+          "includes_overtime": true,
+          "lock_id": "a7c26ccc8d3150aa800bec52b10ceb27",
+          "log_loss": 0.307068786251971,
+          "realm": "live",
+          "result_revision": "f53d45e32d1dab21a3eff92e408b505fd776b22341faa40616599c5082909afa",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -17830,7 +17858,21 @@
       "snapshot_ids": [
         "ec8d9eba978440358b378dd3fe0860ce"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 95,
+          "brier": 0.55100929,
+          "graded_at": "2026-12-13T19:33:25.752180Z",
+          "home_score": 77,
+          "includes_overtime": true,
+          "lock_id": "efcc79fe950118e348aee35bf1b59852",
+          "log_loss": 1.3559591613238176,
+          "realm": "live",
+          "result_revision": "41e4849d600c7649b775c7a142e4fbaf66d40a4192f99a1ae5ca9a2640644261",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
