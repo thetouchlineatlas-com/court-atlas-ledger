@@ -28465,7 +28465,23 @@
         "ba0bdabc507f44f4990b96653da42edc"
       ],
       "total_points": 222.4,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 117,
+          "brier": 0.06692569,
+          "graded_at": "2026-12-16T05:32:59.821590Z",
+          "home_score": 113,
+          "includes_overtime": true,
+          "lock_id": "616f25bf71bcff1a603545edcd407093",
+          "log_loss": 0.2993498773194629,
+          "margin_abs_error": 3.4699999999999998,
+          "realm": "live",
+          "result_revision": "d19f6b96a925f57d2a095d93b5aa9f181ec6062b04d93b4f31c0aeab74834809",
+          "supersedes_grade": null,
+          "total_abs_error": 7.599999999999994,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -34632,7 +34648,22 @@
         "fa31ce2a89de4b69ba5a4499d9bd999d"
       ],
       "total_points": 222.4,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 117,
+          "brier": 0.10452288999999998,
+          "graded_at": "2026-12-16T05:32:59.823790Z",
+          "home_score": 113,
+          "includes_overtime": true,
+          "lock_id": "3c05b20d1e1fab8bbfc1b79ef4292773",
+          "log_loss": 0.3905272357439571,
+          "realm": "live",
+          "result_revision": "d19f6b96a925f57d2a095d93b5aa9f181ec6062b04d93b4f31c0aeab74834809",
+          "supersedes_grade": null,
+          "total_abs_error": 7.599999999999994,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
