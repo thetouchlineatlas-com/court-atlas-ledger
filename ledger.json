@@ -41181,6 +41181,72 @@
       "total_points": 231.8,
       "grades": [],
       "dispositions": []
+    },
+    {
+      "id": "700bdd0e3a5ab79d298610aca9b57b2a",
+      "sha256": "700bdd0e3a5ab79d298610aca9b57b2a74a74ecdba6b56e2d0c74474078a5d07",
+      "created_at": "2026-12-17T11:33:31.204217Z",
+      "cutoff": "2026-12-17T11:33:31.204211Z",
+      "deadline": "2026-12-17T17:30:00.000000Z",
+      "draft_id": "ce78081206a4e82fa7715a6ed1dbca0921c832e3f4db232b7a346d25160f117a",
+      "event_id": "event:euroleague:E2026_176",
+      "event_revision": "e57d0f31632e3825977c620ceb1fc51e252d3699dd463ce9384c1d630f81f359",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-17T11:33:31.204088Z",
+          "event_id": "event:euroleague:E2026_176",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "101dd94f617d48899658e7f1b0c82487",
+            "2bb97f7198614b8ebd7859639a62ed1c"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:club:olimpia-milano",
+              "event_id": "event:euroleague:E2026_176",
+              "home_id": "team:club:anadolu-efes",
+              "league": "euroleague",
+              "milestone_id": "3374e97b-3952-52ef-87d5-f7542f1c96ef",
+              "observed_at": "2026-12-17T11:33:30.787384Z",
+              "p_home": 0.5979899497487436,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "101dd94f617d48899658e7f1b0c82487",
+                "2bb97f7198614b8ebd7859639a62ed1c"
+              ],
+              "source_event_id": "KXEUROLEAGUEGAME-26DEC181230OLMEFS",
+              "source_start_utc": "2026-12-18T17:30:00.000000Z",
+              "start_utc": "2026-12-18T17:30:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-18T17:30:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "euroleague",
+      "locked_at": "2026-12-17T11:33:31.205520Z",
+      "margin_home": 3.15,
+      "model": "v1.5-2026-12",
+      "p_away": 0.4123,
+      "p_home": 0.5877,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-18T17:30:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "101dd94f617d48899658e7f1b0c82487",
+        "2bb97f7198614b8ebd7859639a62ed1c",
+        "7a87ecf65bb54bfbbc0102ea46e2e5c0"
+      ],
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
