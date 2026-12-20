@@ -51432,7 +51432,21 @@
       "snapshot_ids": [
         "f801964f3d3f4bfaac05a6310fbffad1"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 92,
+          "brier": 0.27102435999999996,
+          "graded_at": "2026-12-20T13:33:24.560335Z",
+          "home_score": 91,
+          "includes_overtime": true,
+          "lock_id": "932213aa6c6847848141510ba899d70a",
+          "log_loss": 0.7352199569818529,
+          "realm": "live",
+          "result_revision": "16a2ab32bc169dc8c0cdf5e42870d5e2264f42b99af648f7df05d7644d737415",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -51473,7 +51487,21 @@
       "snapshot_ids": [
         "130e00b4a9b14a60b657e766c2f4daea"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 79,
+          "brier": 0.07230721000000001,
+          "graded_at": "2026-12-20T13:33:24.562909Z",
+          "home_score": 91,
+          "includes_overtime": true,
+          "lock_id": "38555a612aac87a6ea840b06a6efa8ec",
+          "log_loss": 0.31320502968286684,
+          "realm": "live",
+          "result_revision": "4d4b9b25b1f2077b7a7bf4b0f14d44d41ced04876f341ec77df8875b18c89dbb",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -51555,7 +51583,21 @@
       "snapshot_ids": [
         "bdb396abe4a14cf8b328da6dba9cf1a9"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 81,
+          "brier": 0.012454560000000007,
+          "graded_at": "2026-12-20T13:33:24.564273Z",
+          "home_score": 100,
+          "includes_overtime": true,
+          "lock_id": "3d1d4e34f75b7247553ec34cd55aed3a",
+          "log_loss": 0.1183331869618647,
+          "realm": "live",
+          "result_revision": "851304fc5f0d3b9284783651983914b3e52d3972fa4a26e67b509999406386be",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
