@@ -51542,7 +51542,21 @@
       "snapshot_ids": [
         "504e3525ebf64e81a2b80988be46dcdf"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 97,
+          "brier": 0.68657796,
+          "graded_at": "2026-12-20T15:33:14.514320Z",
+          "home_score": 91,
+          "includes_overtime": true,
+          "lock_id": "57d88303fe325dda95ba8bb9a81b17b1",
+          "log_loss": 1.7637552728184576,
+          "realm": "live",
+          "result_revision": "1769efddd5ad5d54de4383b63ceaeacae98f07a1d0e93a7e5e6b4ab1a12976b2",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
