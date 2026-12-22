@@ -63736,6 +63736,444 @@
         }
       ],
       "dispositions": []
+    },
+    {
+      "id": "fc7a9ed9ef301d2e6d27c0b1fa98f210",
+      "sha256": "fc7a9ed9ef301d2e6d27c0b1fa98f210a23cd1b9b0946ead1004dc15c91f7089",
+      "created_at": "2026-12-22T11:33:34.975087Z",
+      "cutoff": "2026-12-22T11:33:34.975077Z",
+      "deadline": "2026-12-22T16:00:00.000000Z",
+      "draft_id": "1dfd645fa0fd3578e009a3ef068a882aecd0652558dc71aa0a3fff5ee63c87b3",
+      "event_id": "event:euroleague:E2026_187",
+      "event_revision": "f5ada65fc7457ddeed572d1c239e5841d1854f71a86ffb816625340473ed707d",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-22T11:33:34.974842Z",
+          "event_id": "event:euroleague:E2026_187",
+          "p_home": 0.5052356020942408,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "a6f105bff7d34ba797e34fdfde1e4cee",
+            "d9c24c5889cd40dfa69fc5a72f4f0393",
+            "f77b12dde294481e9352d68eeea234fd"
+          ],
+          "source_count": 5,
+          "sources": [
+            {
+              "away_id": "team:club:panathinaikos",
+              "event_id": "event:euroleague:E2026_187",
+              "home_id": "team:club:dubai-basketball",
+              "league": "euroleague",
+              "milestone_id": "3388ae3c-a1ca-527e-9fd5-55d422c890cc",
+              "observed_at": "2026-12-22T11:33:34.481755Z",
+              "p_home": 0.52,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "f77b12dde294481e9352d68eeea234fd",
+                "a6f105bff7d34ba797e34fdfde1e4cee"
+              ],
+              "source_event_id": "KXEUROLEAGUEGAME-26DEC231100PANDUB",
+              "source_start_utc": "2026-12-23T16:00:00.000000Z",
+              "start_utc": "2026-12-23T16:00:00.000000Z",
+              "transport": "kalshi"
+            },
+            {
+              "away_id": "team:club:panathinaikos",
+              "event_id": "event:euroleague:E2026_187",
+              "home_id": "team:club:dubai-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-22T11:33:34.969362Z",
+              "p_home": 0.5052356020942408,
+              "provider": "fanduel",
+              "provider_updated_at": "2026-12-22T11:33:09Z",
+              "snapshot_ids": [
+                "d9c24c5889cd40dfa69fc5a72f4f0393"
+              ],
+              "source_event_id": "e60a9e243e59673a6ae00d21b177e423",
+              "source_start_utc": "2026-12-23T16:00:00.000000Z",
+              "spread_home": -1.5,
+              "start_utc": "2026-12-23T16:00:00.000000Z",
+              "total_line": 168.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:club:panathinaikos",
+              "event_id": "event:euroleague:E2026_187",
+              "home_id": "team:club:dubai-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-22T11:33:34.969362Z",
+              "p_home": 0.5,
+              "provider": "betmgm",
+              "provider_updated_at": "2026-12-22T11:33:10Z",
+              "snapshot_ids": [
+                "d9c24c5889cd40dfa69fc5a72f4f0393"
+              ],
+              "source_event_id": "e60a9e243e59673a6ae00d21b177e423",
+              "source_start_utc": "2026-12-23T16:00:00.000000Z",
+              "spread_home": 1.5,
+              "start_utc": "2026-12-23T16:00:00.000000Z",
+              "total_line": 168.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:club:panathinaikos",
+              "event_id": "event:euroleague:E2026_187",
+              "home_id": "team:club:dubai-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-22T11:33:34.969362Z",
+              "p_home": 0.5118733509234827,
+              "provider": "betrivers",
+              "provider_updated_at": "2026-12-22T11:33:29Z",
+              "snapshot_ids": [
+                "d9c24c5889cd40dfa69fc5a72f4f0393"
+              ],
+              "source_event_id": "e60a9e243e59673a6ae00d21b177e423",
+              "source_start_utc": "2026-12-23T16:00:00.000000Z",
+              "spread_home": -0.5,
+              "start_utc": "2026-12-23T16:00:00.000000Z",
+              "total_line": 168.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:club:panathinaikos",
+              "event_id": "event:euroleague:E2026_187",
+              "home_id": "team:club:dubai-basketball",
+              "league": "euroleague",
+              "observed_at": "2026-12-22T11:33:34.969362Z",
+              "p_home": 0.5052356020942408,
+              "provider": "draftkings",
+              "provider_updated_at": "2026-12-22T11:32:40Z",
+              "snapshot_ids": [
+                "d9c24c5889cd40dfa69fc5a72f4f0393"
+              ],
+              "source_event_id": "e60a9e243e59673a6ae00d21b177e423",
+              "source_start_utc": "2026-12-23T16:00:00.000000Z",
+              "spread_home": -1.5,
+              "start_utc": "2026-12-23T16:00:00.000000Z",
+              "total_line": 168.5,
+              "transport": "odds-api"
+            }
+          ],
+          "spread_home_line": -1.0,
+          "start_utc": "2026-12-23T16:00:00.000000Z",
+          "status": "available",
+          "total_line": 168.5
+        }
+      },
+      "league": "euroleague",
+      "locked_at": "2026-12-22T11:33:34.976471Z",
+      "margin_home": 1.35,
+      "model": "v1.5-2026-12",
+      "p_away": 0.46020000000000005,
+      "p_home": 0.5398,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-23T16:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "7a87ecf65bb54bfbbc0102ea46e2e5c0",
+        "a6f105bff7d34ba797e34fdfde1e4cee",
+        "d9c24c5889cd40dfa69fc5a72f4f0393",
+        "f77b12dde294481e9352d68eeea234fd"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "495c306de8dbba1f47a8eee3caf4530b",
+      "sha256": "495c306de8dbba1f47a8eee3caf4530bfafd5ac584093ae564b270eab0ed83da",
+      "created_at": "2026-12-22T11:33:34.977785Z",
+      "cutoff": "2026-12-22T11:33:34.977778Z",
+      "deadline": "2026-12-22T16:30:00.000000Z",
+      "draft_id": "a6af6ec4b9af55be0c78d3830674d389bf4cb27560fcfbaf9568a12c07b993ed",
+      "event_id": "event:eurocup:U2026_167",
+      "event_revision": "f148fdae45d2469092d6bb72e26cd5851a138fc7c960d100c93be95ac6b339b2",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-22T11:33:34.977759Z",
+          "event_id": "event:eurocup:U2026_167",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-23T16:30:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "eurocup",
+      "locked_at": "2026-12-22T11:33:34.978712Z",
+      "margin_home": -3.02,
+      "model": "v1.5-2026-12",
+      "p_away": 0.5137,
+      "p_home": 0.4863,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-23T16:30:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "e3b8256341fa4c10b07e933f92b3cd55"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "093592565ee426d49ab42cc215ccb3e8",
+      "sha256": "093592565ee426d49ab42cc215ccb3e891fb5a1cd6de5f7185e0060a483cb386",
+      "created_at": "2026-12-22T11:33:34.979809Z",
+      "cutoff": "2026-12-22T11:33:34.979797Z",
+      "deadline": "2026-12-22T16:45:00.000000Z",
+      "draft_id": "03d1efeca378189eaa899de320b6efe36a8f4ad78dd7e057d30a18c583f31639",
+      "event_id": "event:bcl:136318",
+      "event_revision": "5bf7d40cc69b441f51b4552d4bbbd95f545fe5dd8f2dec1490fe69046923b552",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-22T11:33:34.979775Z",
+          "event_id": "event:bcl:136318",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-23T16:45:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "bcl",
+      "locked_at": "2026-12-22T11:33:34.980706Z",
+      "margin_home": -10.49,
+      "model": "v1.5-2026-12",
+      "p_away": 0.8333,
+      "p_home": 0.1667,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-23T16:45:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "7b9c13da6cca4f79b0f79543458f2091"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "daa967874031929d846db8b862550cc1",
+      "sha256": "daa967874031929d846db8b862550cc138b913c99579fb74ba328d0bfa41fa0b",
+      "created_at": "2026-12-22T11:33:34.981897Z",
+      "cutoff": "2026-12-22T11:33:34.981890Z",
+      "deadline": "2026-12-22T17:00:00.000000Z",
+      "draft_id": "500bbb852d8c9c639fe770fc4e8fc2334c1f3e159118e4236269e9ea4ec6e9e4",
+      "event_id": "event:eurocup:U2026_172",
+      "event_revision": "b8e290fb070d09863f729b34ea909c657415099d31da46e9fa1b6c99593746c6",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-22T11:33:34.981853Z",
+          "event_id": "event:eurocup:U2026_172",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-23T17:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "eurocup",
+      "locked_at": "2026-12-22T11:33:34.982677Z",
+      "margin_home": 0.89,
+      "model": "v1.5-2026-12",
+      "p_away": 0.5012,
+      "p_home": 0.4988,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-23T17:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "e3b8256341fa4c10b07e933f92b3cd55"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "642e29ff54e1a03d5c1f60cf7ff9a979",
+      "sha256": "642e29ff54e1a03d5c1f60cf7ff9a979da3abb3a250f13625be4b3e8685ea358",
+      "created_at": "2026-12-22T11:33:34.983726Z",
+      "cutoff": "2026-12-22T11:33:34.983718Z",
+      "deadline": "2026-12-22T17:00:00.000000Z",
+      "draft_id": "59caa5679fcf643c0bd6e34bfcc8910605e43d1db7b981ba73b7c9c2680a54ce",
+      "event_id": "event:eurocup:U2026_164",
+      "event_revision": "f75d7533ae534c3ea2c66e816a89d9c555dc353e755508ca407b727a7e450037",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-22T11:33:34.983696Z",
+          "event_id": "event:eurocup:U2026_164",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-23T17:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "eurocup",
+      "locked_at": "2026-12-22T11:33:34.984550Z",
+      "margin_home": -9.65,
+      "model": "v1.5-2026-12",
+      "p_away": 0.7365999999999999,
+      "p_home": 0.2634,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-23T17:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "e3b8256341fa4c10b07e933f92b3cd55"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "745cf421c97617b365cf72436187d780",
+      "sha256": "745cf421c97617b365cf72436187d7804ef2299e12938f6cf7cc7a402f8b661f",
+      "created_at": "2026-12-22T11:33:34.985783Z",
+      "cutoff": "2026-12-22T11:33:34.985774Z",
+      "deadline": "2026-12-22T17:00:00.000000Z",
+      "draft_id": "ae1819bd80666737a870c4445143b3d8f4435867bcb608e0f250415ceca46c06",
+      "event_id": "event:bcl:136245",
+      "event_revision": "48f66f822d0752fde22afd63ad5caff495e022878703791fd22316589014ea46",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-22T11:33:34.985746Z",
+          "event_id": "event:bcl:136245",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-23T17:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "bcl",
+      "locked_at": "2026-12-22T11:33:34.986589Z",
+      "margin_home": 7.59,
+      "model": "v1.5-2026-12",
+      "p_away": 0.2882,
+      "p_home": 0.7118,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-23T17:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "c36189a22b234a5ab0502c50b63e2487"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "f7ce04a445212464cfe027199dc43e9d",
+      "sha256": "f7ce04a445212464cfe027199dc43e9d0d1d3849a1c06753f2aff2a3d5ba77c5",
+      "created_at": "2026-12-22T11:33:34.987624Z",
+      "cutoff": "2026-12-22T11:33:34.987618Z",
+      "deadline": "2026-12-22T17:00:00.000000Z",
+      "draft_id": "eeca75a1df512325412e6e1fde43f59ee0a165b977da7a80c5aa747382cfac12",
+      "event_id": "event:bcl:136246",
+      "event_revision": "7667eb9a3b4b555c18d72affc3a0a4ad75edb9050c0695fe3f1330c55df78182",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-22T11:33:34.987600Z",
+          "event_id": "event:bcl:136246",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-23T17:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "bcl",
+      "locked_at": "2026-12-22T11:33:34.988439Z",
+      "margin_home": 0.97,
+      "model": "v1.5-2026-12",
+      "p_away": 0.4062,
+      "p_home": 0.5938,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-23T17:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "c36189a22b234a5ab0502c50b63e2487"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "4e293509e691bb7184e6ad899eeb6b54",
+      "sha256": "4e293509e691bb7184e6ad899eeb6b54dab5a2df6c052b52a21158c1f9a9744d",
+      "created_at": "2026-12-22T11:33:34.989393Z",
+      "cutoff": "2026-12-22T11:33:34.989388Z",
+      "deadline": "2026-12-22T17:30:00.000000Z",
+      "draft_id": "95604910ca6b017f5c4e6040fc8265b9fca58fc9af526b84c259f8237234b71d",
+      "event_id": "event:bcl:136317",
+      "event_revision": "2fc3f0454d35dd2cb26169cbef7d501b14fbd749187cbca51663dbd4c7d05453",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-22T11:33:34.989371Z",
+          "event_id": "event:bcl:136317",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-23T17:30:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "bcl",
+      "locked_at": "2026-12-22T11:33:34.990140Z",
+      "margin_home": 1.85,
+      "model": "v1.5-2026-12",
+      "p_away": 0.41059999999999997,
+      "p_home": 0.5894,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-23T17:30:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "c36189a22b234a5ab0502c50b63e2487"
+      ],
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
