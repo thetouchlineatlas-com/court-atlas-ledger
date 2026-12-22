@@ -15,4 +15,6 @@ To check a hash, run `sha256sum` on the file in `records/` (or in `ai-records/`)
 
 A hash proves that bytes match a recorded digest. It does not independently prove when a prediction became public; repository commit history is separate publication evidence. Match cancellations, time changes and result corrections remain visible in the exported record.
 
+When a game moves after the lock: a new tip-off time on the same local game day keeps the forecast, provided it locked before both the old and the new time, and it is graded; these moves are listed in `tipoff_changes` in `ledger.json`. A move to another day, a postponement or a cancellation voids it (`dispositions`). A forecast voided before this rule existed can be restored: `corrections` then holds both the original `void_schedule_change` entry and a `lock_reinstated` entry, and the forecast record and its hash do not change.
+
 Public forecast data is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Attribution: **The Court Atlas**, with a link to this repository or the website. Raw source feeds, credentials, private operational data and messages are not included or licensed by this repository. The verification script is provided under the MIT license stated in its header.

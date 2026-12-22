@@ -34798,17 +34798,24 @@
         "cde11a81664f425ca3baf21985f0c8d8"
       ],
       "total_points": 221.9,
-      "grades": [],
-      "dispositions": [
+      "grades": [
         {
-          "at": "2026-12-17T03:32:03.877827Z",
-          "event_revision": "361c88d37a199edf6e7d1db0583ac12cb31cf59c1d20927eb357b2d676e5b008",
-          "kind": "void_schedule_change",
+          "away_score": 121,
+          "brier": 0.33942276,
+          "graded_at": "2026-12-22T04:38:37.303970Z",
+          "home_score": 118,
+          "includes_overtime": true,
           "lock_id": "a8c09d53f287a331356c57606da50e2d",
-          "new_start": "2026-12-17T02:47:00.000000Z",
-          "old_start": "2026-12-17T02:30:00.000000Z"
+          "log_loss": 0.8737102843390367,
+          "margin_abs_error": 6.01,
+          "realm": "live",
+          "result_revision": "218ed66c1f48206ba1c21f9db8c31f8204705a14ba119e569d6584f2a4721a90",
+          "supersedes_grade": null,
+          "total_abs_error": 17.099999999999994,
+          "y": 0
         }
-      ]
+      ],
+      "dispositions": []
     },
     {
       "id": "3c05b20d1e1fab8bbfc1b79ef4292773",
@@ -41052,17 +41059,23 @@
         "d26ae90ab33d48bba4a7ff4780430155"
       ],
       "total_points": 221.8,
-      "grades": [],
-      "dispositions": [
+      "grades": [
         {
-          "at": "2026-12-17T03:32:03.878130Z",
-          "event_revision": "361c88d37a199edf6e7d1db0583ac12cb31cf59c1d20927eb357b2d676e5b008",
-          "kind": "void_schedule_change",
+          "away_score": 121,
+          "brier": 0.25170289,
+          "graded_at": "2026-12-22T04:39:00.973969Z",
+          "home_score": 118,
+          "includes_overtime": true,
           "lock_id": "74121322ab708a3c8d382c96e6dc7696",
-          "new_start": "2026-12-17T02:47:00.000000Z",
-          "old_start": "2026-12-17T02:30:00.000000Z"
+          "log_loss": 0.6965529736947782,
+          "realm": "live",
+          "result_revision": "218ed66c1f48206ba1c21f9db8c31f8204705a14ba119e569d6584f2a4721a90",
+          "supersedes_grade": null,
+          "total_abs_error": 17.19999999999999,
+          "y": 0
         }
-      ]
+      ],
+      "dispositions": []
     },
     {
       "id": "74386094399ab9fe2e23a425f9246ff3",
@@ -63669,6 +63682,35 @@
       "old_start": "2026-12-17T02:30:00.000000Z",
       "new_start": "2026-12-17T02:47:00.000000Z",
       "event_revision": "361c88d37a199edf6e7d1db0583ac12cb31cf59c1d20927eb357b2d676e5b008"
+    },
+    {
+      "lock_id": "a8c09d53f287a331356c57606da50e2d",
+      "event_id": "event:espn-nba:401910129",
+      "league": "nba",
+      "kind": "lock_reinstated",
+      "at": "2026-12-22T04:38:25.720991Z",
+      "audit_seq": 64111,
+      "audit_sha256": "74c9dea6d8199766a07cabe5a0af291282b742b77f9e993e82bb108a76e54c15",
+      "old_start": "2026-12-17T02:30:00.000000Z",
+      "new_start": "2026-12-17T02:47:00.000000Z",
+      "voided_at": "2026-12-17T03:32:03.877827Z",
+      "note": "Tip-off moved 17 minutes on the same game day (02:30 to 02:47 UTC). Voided before the same-day rule of 22 December 2026.",
+      "event_revision": "218ed66c1f48206ba1c21f9db8c31f8204705a14ba119e569d6584f2a4721a90"
+    },
+    {
+      "lock_id": "74121322ab708a3c8d382c96e6dc7696",
+      "event_id": "event:espn-nba:401910129",
+      "league": "nba",
+      "kind": "lock_reinstated",
+      "at": "2026-12-22T04:38:49.143762Z",
+      "audit_seq": 64113,
+      "audit_sha256": "bd90a0f02a3dd60f556121926f5cffd87a3d7298d3afbd8aaea72170a57e0bfe",
+      "old_start": "2026-12-17T02:30:00.000000Z",
+      "new_start": "2026-12-17T02:47:00.000000Z",
+      "voided_at": "2026-12-17T03:32:03.878130Z",
+      "note": "Tip-off moved 17 minutes on the same game day (02:30 to 02:47 UTC). Voided before the same-day rule of 22 December 2026.",
+      "event_revision": "218ed66c1f48206ba1c21f9db8c31f8204705a14ba119e569d6584f2a4721a90"
     }
-  ]
+  ],
+  "tipoff_changes": []
 }
