@@ -38,9 +38,13 @@ def main():
         check(hashlib.sha256(raw).hexdigest()==row['sha256'],'Forecast hash mismatch: '+row['id'])
         check((ROOT/'records'/f"{row['id']}.json").read_bytes()==raw,'Original bytes mismatch: '+row['id'])
     ai=json.loads((ROOT/'ai.json').read_bytes()) if (ROOT/'ai.json').exists() else {'records':[]}
+    # ai.json holds summaries: the same record without evidence.sources. The hash covers the complete original in ai-records/.
     for item in ai['records']:
-        raw=canonical(item['record']);rid=item['record']['id']
+        rid=item['record']['id'];raw=(ROOT/'ai-records'/f'{rid}.json').read_bytes()
         check(hashlib.sha256(raw).hexdigest()==item['sha256'],'AI hash mismatch: '+rid)
-        check((ROOT/'ai-records'/f'{rid}.json').read_bytes()==raw,'AI original bytes mismatch: '+rid)
+        full=json.loads(raw)
+        check(canonical(full)==raw,'AI original is not canonical JSON: '+rid)
+        full['evidence'].pop('sources',None)
+        check(canonical(full)==canonical(item['record']),'AI summary differs from the original: '+rid)
     print(f"Verified {count} files, {len(ledger['records'])} statistical forecasts and {len(ai['records'])} AI forecasts.")
 if __name__=='__main__':main()
