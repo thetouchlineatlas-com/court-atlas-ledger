@@ -76077,7 +76077,30 @@
         "a7da62a8efa546bf958984f530adf6ca"
       ],
       "total_points": 228.8,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 85,
+          "brier": 0.08082649,
+          "graded_at": "2026-12-25T23:33:14.735506Z",
+          "home_score": 131,
+          "includes_overtime": true,
+          "lock_id": "e1212f58dbb83ceabcea8a7f971e0a8d",
+          "log_loss": 0.33449419423758525,
+          "margin_abs_error": 38.39,
+          "over_under": {
+            "actual_total": 216,
+            "brier": 0.289932,
+            "line": 227.0,
+            "outcome": "under",
+            "p_over_no_push": 0.5385
+          },
+          "realm": "live",
+          "result_revision": "362691164e044a60977a66f2e7ffbaa7568fcdca1785990f1d35436fa19d7b26",
+          "supersedes_grade": null,
+          "total_abs_error": 12.800000000000011,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -78127,7 +78150,29 @@
         "f373b2ddf68f4015b65a98783dc0e3f8"
       ],
       "total_points": 228.8,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 85,
+          "brier": 0.07924224999999999,
+          "graded_at": "2026-12-25T23:33:14.738705Z",
+          "home_score": 131,
+          "includes_overtime": true,
+          "lock_id": "9f28de1331f1ac49c38fe48355417ca8",
+          "log_loss": 0.3305895734630574,
+          "over_under": {
+            "actual_total": 216,
+            "brier": 0.300414,
+            "line": 226.5,
+            "outcome": "under",
+            "p_over_no_push": 0.5481
+          },
+          "realm": "live",
+          "result_revision": "362691164e044a60977a66f2e7ffbaa7568fcdca1785990f1d35436fa19d7b26",
+          "supersedes_grade": null,
+          "total_abs_error": 12.800000000000011,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -78731,6 +78776,533 @@
         "c251f3a65b3746689ab1e1b18419ed53"
       ],
       "total_points": 229.0,
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "e58175aa7bc15226167bf1c37dd0e395",
+      "sha256": "e58175aa7bc15226167bf1c37dd0e395098bb02b14b94942e2ab60c1e88cca97",
+      "created_at": "2026-12-25T23:33:14.697085Z",
+      "cutoff": "2026-12-25T23:33:14.697069Z",
+      "deadline": "2026-12-26T00:00:00.000000Z",
+      "draft_id": "d6d3f6d134ae05cbdc7532abb2b9c056b32ff6abdb5974c5a838cbe54f825cbd",
+      "event_id": "event:espn-nba:401910191",
+      "event_revision": "6493c80ec95884d32c722e398a92e3ce858e4b7fcf800933c541f89bb71a6aec",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 42.865,
+            "players": [
+              {
+                "loss": 25.511,
+                "name": "Barnes, Scottie",
+                "p_absent": 0.989,
+                "share": 0.5,
+                "status": "Out",
+                "value": 51.59
+              },
+              {
+                "loss": 9.812,
+                "name": "Poeltl, Jakob",
+                "p_absent": 0.485,
+                "share": 0.7,
+                "status": "Questionable",
+                "value": 28.9
+              },
+              {
+                "loss": 5.67,
+                "name": "Battle, Jamison",
+                "p_absent": 0.485,
+                "share": 0.7,
+                "status": "Questionable",
+                "value": 16.7
+              },
+              {
+                "loss": 1.087,
+                "name": "Jackson-Davis, Trayce",
+                "p_absent": 0.989,
+                "share": 0.1,
+                "status": "Out",
+                "value": 10.99
+              },
+              {
+                "loss": 0.785,
+                "name": "Bradley, Jaden",
+                "p_absent": 0.989,
+                "share": 0.2,
+                "status": "Out",
+                "value": 3.97
+              },
+              {
+                "name": "Leonard, Kawhi",
+                "note": "too_few_games",
+                "p_absent": 0.989,
+                "status": "Out"
+              }
+            ]
+          },
+          "delta_logit": 0.01502,
+          "home": {
+            "loss": 38.573,
+            "players": [
+              {
+                "loss": 19.048,
+                "name": "Wagner, Franz",
+                "p_absent": 0.989,
+                "share": 0.4,
+                "status": "Out",
+                "value": 48.15
+              },
+              {
+                "loss": 16.908,
+                "name": "Bitadze, Goga",
+                "p_absent": 0.989,
+                "share": 0.8,
+                "status": "Out",
+                "value": 21.37
+              },
+              {
+                "loss": 2.617,
+                "name": "Richardson, Jase",
+                "p_absent": 0.485,
+                "share": 0.5,
+                "status": "Questionable",
+                "value": 10.79
+              },
+              {
+                "name": "Banchero, Paolo",
+                "note": "too_few_games",
+                "p_absent": 0.989,
+                "status": "Out"
+              },
+              {
+                "name": "Isaac, Jonathan",
+                "note": "no_stats_this_season",
+                "p_absent": 0.989,
+                "status": "Out"
+              },
+              {
+                "name": "Nelson, Izaiyah",
+                "note": "no_stats_this_season",
+                "p_absent": 0.989,
+                "status": "Out"
+              },
+              {
+                "name": "Penda, Noah",
+                "note": "no_stats_this_season",
+                "p_absent": 0.989,
+                "status": "Out"
+              }
+            ]
+          },
+          "pending": [],
+          "ready": true,
+          "report": {
+            "published_utc": "2026-12-25T23:30:00Z",
+            "snapshot_id": "5981bbdd1a8f4b36b1741988e0728456",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_30PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": 4.24,
+        "market": {
+          "captured_at": "2026-12-25T23:33:14.692854Z",
+          "event_id": "event:espn-nba:401910191",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "0d6a4f11fcfa4a7392050510bb1e3afa",
+            "6f1f3b934f4a4f41b02c22dc753198ed"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:28",
+              "event_id": "event:espn-nba:401910191",
+              "home_id": "team:espn-nba:19",
+              "league": "nba",
+              "milestone_id": "57a9c625-9dfd-5bff-b4db-34b624fee148",
+              "observed_at": "2026-12-25T23:33:14.388687Z",
+              "p_home": 0.585,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "6f1f3b934f4a4f41b02c22dc753198ed",
+                "0d6a4f11fcfa4a7392050510bb1e3afa"
+              ],
+              "source_event_id": "KXNBAGAME-26DEC26TORORL",
+              "source_start_utc": "2026-12-27T00:00:00.000000Z",
+              "start_utc": "2026-12-27T00:00:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-27T00:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        },
+        "p_home_elo": 0.6389
+      },
+      "league": "nba",
+      "locked_at": "2026-12-25T23:33:14.698795Z",
+      "margin_home": 4.33,
+      "model": "v1.5-2026-12",
+      "p_away": 0.3577,
+      "p_home": 0.6423,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-27T00:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "0d6a4f11fcfa4a7392050510bb1e3afa",
+        "3bf3d7bfa1964ae984a0c8b34ec96ea9",
+        "5981bbdd1a8f4b36b1741988e0728456",
+        "6f1f3b934f4a4f41b02c22dc753198ed"
+      ],
+      "total_points": 217.8,
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "c3f932ca95b18626157f06e279303d90",
+      "sha256": "c3f932ca95b18626157f06e279303d90965bd506bcb86566a9fc684cb495a42b",
+      "created_at": "2026-12-25T23:33:14.702603Z",
+      "cutoff": "2026-12-25T23:33:14.702591Z",
+      "deadline": "2026-12-26T01:00:00.000000Z",
+      "draft_id": "181b92e464260d06c4bc570c6c3eef9380514b5629d385ff55c6d3aced6e604a",
+      "event_id": "event:espn-nba:401910192",
+      "event_revision": "0e245e463cc5fc27f8d9665b25e0f3a0ede85d9887efda5ea171c577d5c2273c",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 3.088,
+            "players": [
+              {
+                "loss": 2.759,
+                "name": "Duren, Jalen",
+                "p_absent": 0.989,
+                "share": 0.1,
+                "status": "Out",
+                "value": 27.9
+              },
+              {
+                "loss": 0.328,
+                "name": "Jones, Isaac",
+                "p_absent": 0.989,
+                "share": 0.1,
+                "status": "Out",
+                "value": 3.32
+              },
+              {
+                "loss": 0.0,
+                "name": "Cunningham, Cade",
+                "p_absent": 0.989,
+                "share": 0.0,
+                "status": "Out",
+                "value": 46.11
+              },
+              {
+                "name": "Onyenso, Ugonna",
+                "note": "no_stats_this_season",
+                "p_absent": 0.989,
+                "status": "Out"
+              },
+              {
+                "loss": 0.0,
+                "name": "Prince, Taurean",
+                "p_absent": 0.989,
+                "share": 0.0,
+                "status": "Out",
+                "value": 5.3
+              }
+            ]
+          },
+          "delta_logit": -0.09856,
+          "home": {
+            "loss": 31.247,
+            "players": [
+              {
+                "loss": 20.194,
+                "name": "Smith, Jalen",
+                "p_absent": 0.989,
+                "share": 0.7,
+                "status": "Out",
+                "value": 29.17
+              },
+              {
+                "loss": 6.591,
+                "name": "Williams, Patrick",
+                "p_absent": 0.485,
+                "share": 0.9,
+                "status": "Questionable",
+                "value": 15.1
+              },
+              {
+                "loss": 4.461,
+                "name": "Essengue, Noa",
+                "p_absent": 0.485,
+                "share": 0.7,
+                "status": "Questionable",
+                "value": 13.14
+              },
+              {
+                "loss": 0.0,
+                "name": "Wilson, Caleb",
+                "p_absent": 0.485,
+                "share": 0.0,
+                "status": "Questionable",
+                "value": 34.59
+              }
+            ]
+          },
+          "pending": [],
+          "ready": true,
+          "report": {
+            "published_utc": "2026-12-25T23:30:00Z",
+            "snapshot_id": "5981bbdd1a8f4b36b1741988e0728456",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_30PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": -0.46,
+        "market": {
+          "captured_at": "2026-12-25T23:33:14.699939Z",
+          "event_id": "event:espn-nba:401910192",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "0d6a4f11fcfa4a7392050510bb1e3afa",
+            "6f1f3b934f4a4f41b02c22dc753198ed"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:8",
+              "event_id": "event:espn-nba:401910192",
+              "home_id": "team:espn-nba:4",
+              "league": "nba",
+              "milestone_id": "e2571697-83b8-5626-8a8d-390fd8e3293d",
+              "observed_at": "2026-12-25T23:33:14.388687Z",
+              "p_home": 0.43283582089552236,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "6f1f3b934f4a4f41b02c22dc753198ed",
+                "0d6a4f11fcfa4a7392050510bb1e3afa"
+              ],
+              "source_event_id": "KXNBAGAME-26DEC26DETCHI",
+              "source_start_utc": "2026-12-27T01:00:00.000000Z",
+              "start_utc": "2026-12-27T01:00:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-27T01:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        },
+        "p_home_elo": 0.5212
+      },
+      "league": "nba",
+      "locked_at": "2026-12-25T23:33:14.703772Z",
+      "margin_home": -1.03,
+      "model": "v1.5-2026-12",
+      "p_away": 0.5034000000000001,
+      "p_home": 0.4966,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-27T01:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "0d6a4f11fcfa4a7392050510bb1e3afa",
+        "3bf3d7bfa1964ae984a0c8b34ec96ea9",
+        "5981bbdd1a8f4b36b1741988e0728456",
+        "6f1f3b934f4a4f41b02c22dc753198ed"
+      ],
+      "total_points": 227.6,
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "718ad6cba5e0b4dd595c954c63d386f8",
+      "sha256": "718ad6cba5e0b4dd595c954c63d386f8f945963fa603d41d1fe77ba5f4b11756",
+      "created_at": "2026-12-25T23:33:14.707145Z",
+      "cutoff": "2026-12-25T23:33:14.707134Z",
+      "deadline": "2026-12-26T01:00:00.000000Z",
+      "draft_id": "e165288791b39be6ede541fdda3e60f23cb167d1cb9b3f75105e0ff4f207b009",
+      "event_id": "event:espn-nba:401910193",
+      "event_revision": "d9a8def88f8083980b360246c163bc663fb019a582b36028b63a3a5dc8c048dc",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 26.427,
+            "players": [
+              {
+                "loss": 19.059,
+                "name": "Brooks, Dillon",
+                "p_absent": 0.989,
+                "share": 0.7,
+                "status": "Out",
+                "value": 27.53
+              },
+              {
+                "loss": 5.869,
+                "name": "Gillespie, Collin",
+                "p_absent": 0.485,
+                "share": 0.5,
+                "status": "Questionable",
+                "value": 24.2
+              },
+              {
+                "loss": 1.499,
+                "name": "Peat, Koa",
+                "p_absent": 0.989,
+                "share": 0.4,
+                "status": "Out",
+                "value": 3.79
+              },
+              {
+                "name": "Williams, Mark",
+                "note": "no_stats_this_season",
+                "p_absent": 0.989,
+                "status": "Out"
+              }
+            ]
+          },
+          "delta_logit": -0.05231,
+          "home": {
+            "loss": 41.374,
+            "players": [
+              {
+                "loss": 16.64,
+                "name": "Irving, Kyrie",
+                "p_absent": 0.989,
+                "share": 0.5,
+                "status": "Out",
+                "value": 33.65
+              },
+              {
+                "loss": 13.47,
+                "name": "Washington, P.J.",
+                "p_absent": 0.989,
+                "share": 0.5,
+                "status": "Out",
+                "value": 27.24
+              },
+              {
+                "loss": 8.08,
+                "name": "Marshall, Naji",
+                "p_absent": 0.485,
+                "share": 0.9,
+                "status": "Questionable",
+                "value": 18.51
+              },
+              {
+                "loss": 2.966,
+                "name": "Martin, Caleb",
+                "p_absent": 0.173,
+                "share": 0.7,
+                "status": "Available",
+                "value": 24.49
+              },
+              {
+                "loss": 0.219,
+                "name": "Howard, Jett",
+                "p_absent": 0.989,
+                "share": 0.1,
+                "status": "Out",
+                "value": 2.21
+              },
+              {
+                "name": "Biberovic, Tarik",
+                "note": "no_stats_this_season",
+                "p_absent": 0.485,
+                "status": "Questionable"
+              },
+              {
+                "loss": 0.0,
+                "name": "Lawal, Tobi",
+                "p_absent": 0.485,
+                "share": 0.0,
+                "status": "Questionable",
+                "value": 3.66
+              },
+              {
+                "name": "Lively II, Dereck",
+                "note": "no_stats_this_season",
+                "p_absent": 0.989,
+                "status": "Out"
+              }
+            ]
+          },
+          "pending": [],
+          "ready": true,
+          "report": {
+            "published_utc": "2026-12-25T23:30:00Z",
+            "snapshot_id": "5981bbdd1a8f4b36b1741988e0728456",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_30PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": 4.12,
+        "market": {
+          "captured_at": "2026-12-25T23:33:14.704780Z",
+          "event_id": "event:espn-nba:401910193",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "0d6a4f11fcfa4a7392050510bb1e3afa",
+            "6f1f3b934f4a4f41b02c22dc753198ed"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:21",
+              "event_id": "event:espn-nba:401910193",
+              "home_id": "team:espn-nba:6",
+              "league": "nba",
+              "milestone_id": "f404d33c-c79f-5b94-968f-edbbe334c9d9",
+              "observed_at": "2026-12-25T23:33:14.388687Z",
+              "p_home": 0.645,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "6f1f3b934f4a4f41b02c22dc753198ed",
+                "0d6a4f11fcfa4a7392050510bb1e3afa"
+              ],
+              "source_event_id": "KXNBAGAME-26DEC26PHXDAL",
+              "source_start_utc": "2026-12-27T01:00:00.000000Z",
+              "start_utc": "2026-12-27T01:00:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-27T01:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        },
+        "p_home_elo": 0.6154
+      },
+      "league": "nba",
+      "locked_at": "2026-12-25T23:33:14.708607Z",
+      "margin_home": 3.82,
+      "model": "v1.5-2026-12",
+      "p_away": 0.397,
+      "p_home": 0.603,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-27T01:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "0d6a4f11fcfa4a7392050510bb1e3afa",
+        "3bf3d7bfa1964ae984a0c8b34ec96ea9",
+        "5981bbdd1a8f4b36b1741988e0728456",
+        "6f1f3b934f4a4f41b02c22dc753198ed"
+      ],
+      "total_points": 228.6,
       "grades": [],
       "dispositions": []
     }
