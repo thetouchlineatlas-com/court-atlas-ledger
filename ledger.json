@@ -77704,6 +77704,98 @@
       "total_points": 213.1,
       "grades": [],
       "dispositions": []
+    },
+    {
+      "id": "46bf947255a508de028c38740b393c40",
+      "sha256": "46bf947255a508de028c38740b393c40dd7e7b021d5f2783d61815c45ea0d7f9",
+      "created_at": "2026-12-25T17:34:11.622166Z",
+      "cutoff": "2026-12-25T17:34:11.622130Z",
+      "deadline": "2026-12-25T18:00:00.000000Z",
+      "draft_id": "95907ca7acaa009ba476f9b90c575c3afed393772daba9e4cba63cbaacc5d2cb",
+      "event_id": "event:espn-nba:401910187",
+      "event_revision": "37a9dc99b0ca1b51955c32b896cffa106af4fbca64d56420c528e432ad991c29",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 0.0,
+            "players": []
+          },
+          "delta_logit": 0.0,
+          "home": {
+            "loss": 0.0,
+            "players": []
+          },
+          "pending": [
+            "Portland Trail Blazers",
+            "Washington Wizards"
+          ],
+          "ready": false,
+          "report": {
+            "published_utc": "2026-12-25T17:15:00Z",
+            "snapshot_id": "b22fed20819d4bdbbde952309659ce25",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_15PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": -5.07,
+        "market": {
+          "captured_at": "2026-12-25T17:34:11.616705Z",
+          "event_id": "event:espn-nba:401910187",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "533c41155dae4cdfab2befba62aa993d",
+            "e73bb33bf9cf4dddb3009913a74e66c4"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:22",
+              "event_id": "event:espn-nba:401910187",
+              "home_id": "team:espn-nba:27",
+              "league": "nba",
+              "milestone_id": "0f120898-b041-55cd-80ce-792a99acb425",
+              "observed_at": "2026-12-25T17:34:11.237579Z",
+              "p_home": 0.373134328358209,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "e73bb33bf9cf4dddb3009913a74e66c4",
+                "533c41155dae4cdfab2befba62aa993d"
+              ],
+              "source_event_id": "KXNBAGAME-26DEC26PORWAS",
+              "source_start_utc": "2026-12-26T18:00:00.000000Z",
+              "start_utc": "2026-12-26T18:00:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-26T18:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        },
+        "p_home_elo": 0.3479
+      },
+      "league": "nba",
+      "locked_at": "2026-12-25T17:34:11.624518Z",
+      "margin_home": -5.07,
+      "model": "v1.5-2026-12",
+      "p_away": 0.6521,
+      "p_home": 0.3479,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-26T18:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "3bf3d7bfa1964ae984a0c8b34ec96ea9",
+        "533c41155dae4cdfab2befba62aa993d",
+        "b22fed20819d4bdbbde952309659ce25",
+        "e73bb33bf9cf4dddb3009913a74e66c4"
+      ],
+      "total_points": 225.2,
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
