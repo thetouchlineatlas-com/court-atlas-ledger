@@ -78084,6 +78084,98 @@
       "total_points": 228.8,
       "grades": [],
       "dispositions": []
+    },
+    {
+      "id": "2c46567019c11763942abd5d6a079976",
+      "sha256": "2c46567019c11763942abd5d6a0799766ffe295a02a2bda988e503cf94528038",
+      "created_at": "2026-12-25T19:33:29.720320Z",
+      "cutoff": "2026-12-25T19:33:29.720305Z",
+      "deadline": "2026-12-25T20:30:00.000000Z",
+      "draft_id": "6e64a9ffa0d99bfcb100de20556ecd9887c56480b4cc892abaff9f5071646f92",
+      "event_id": "event:espn-nba:401910188",
+      "event_revision": "a4e4ab72a9e45f8c701b54e5abef86194e9ffc48f828d130bcd48563036a0848",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 0.0,
+            "players": []
+          },
+          "delta_logit": 0.0,
+          "home": {
+            "loss": 0.0,
+            "players": []
+          },
+          "pending": [
+            "Atlanta Hawks",
+            "Charlotte Hornets"
+          ],
+          "ready": false,
+          "report": {
+            "published_utc": "2026-12-25T19:15:00Z",
+            "snapshot_id": "97a225cd509a4ed089da9efdcc1cf14c",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_02_15PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": 3.75,
+        "market": {
+          "captured_at": "2026-12-25T19:33:29.716746Z",
+          "event_id": "event:espn-nba:401910188",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "2e56cd86c140460db8c3af06cbf6e19f",
+            "96a93e2f252142d2a4f4ce0e71bfbac8"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:30",
+              "event_id": "event:espn-nba:401910188",
+              "home_id": "team:espn-nba:1",
+              "league": "nba",
+              "milestone_id": "b981379e-b7b8-5456-9a21-5fec085dd6c7",
+              "observed_at": "2026-12-25T19:33:28.942490Z",
+              "p_home": 0.6485148514851485,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "96a93e2f252142d2a4f4ce0e71bfbac8",
+                "2e56cd86c140460db8c3af06cbf6e19f"
+              ],
+              "source_event_id": "KXNBAGAME-26DEC26CHAATL",
+              "source_start_utc": "2026-12-26T20:30:00.000000Z",
+              "start_utc": "2026-12-26T20:30:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-26T20:30:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        },
+        "p_home_elo": 0.6268
+      },
+      "league": "nba",
+      "locked_at": "2026-12-25T19:33:29.722256Z",
+      "margin_home": 3.75,
+      "model": "v1.5-2026-12",
+      "p_away": 0.3732,
+      "p_home": 0.6268,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-26T20:30:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "2e56cd86c140460db8c3af06cbf6e19f",
+        "3bf3d7bfa1964ae984a0c8b34ec96ea9",
+        "96a93e2f252142d2a4f4ce0e71bfbac8",
+        "97a225cd509a4ed089da9efdcc1cf14c"
+      ],
+      "total_points": 218.3,
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
