@@ -80682,6 +80682,130 @@
       ],
       "grades": [],
       "dispositions": []
+    },
+    {
+      "id": "30b6d33ef013b376b34e7c74f9790b87",
+      "sha256": "30b6d33ef013b376b34e7c74f9790b875eac9a675b92ef29895258894f859fb7",
+      "created_at": "2026-12-26T11:34:25.690532Z",
+      "cutoff": "2026-12-26T11:34:25.690526Z",
+      "deadline": "2026-12-26T16:00:00.000000Z",
+      "draft_id": "e558245c1481d5f472ade90909f33127448562e0771659ef8cd9b887e1dae05f",
+      "event_id": "event:acb:105497",
+      "event_revision": "4e48d52bb3c7abd36f6a50c5b206c53f36e21837b9f9ca8e7bc1e583d5d34fb6",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-26T11:34:25.690507Z",
+          "event_id": "event:acb:105497",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-27T16:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "acb",
+      "locked_at": "2026-12-26T11:34:25.692945Z",
+      "model": "v1.5-2026-12",
+      "p_away": 0.4396,
+      "p_home": 0.5604,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-27T16:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "a338ee5669a4457c969e31fa51ddd71d"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "5bfc0369d91b0586a3535e19ce928155",
+      "sha256": "5bfc0369d91b0586a3535e19ce92815594a08fcdb183ae07479256940b94ceee",
+      "created_at": "2026-12-26T11:34:25.694303Z",
+      "cutoff": "2026-12-26T11:34:25.694296Z",
+      "deadline": "2026-12-26T17:00:00.000000Z",
+      "draft_id": "6cb19ec6c4dd8625484e0a14f30deb74d6fce71d485e447af02f6b5a815b993d",
+      "event_id": "event:bbl:2006817",
+      "event_revision": "55b8785fad167093c7b223b130fbed0b073bd3782f9b1ca9741fd3e48b8f1332",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-26T11:34:25.694276Z",
+          "event_id": "event:bbl:2006817",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-27T17:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "bbl",
+      "locked_at": "2026-12-26T11:34:25.695439Z",
+      "margin_home": 9.12,
+      "model": "v1.5-2026-12",
+      "p_away": 0.22209999999999996,
+      "p_home": 0.7779,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-27T17:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "43ef808184bc4e6eaebc1fd4410d7fe9"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "3a962ca1048e4add827d8e9afe124c31",
+      "sha256": "3a962ca1048e4add827d8e9afe124c319081f30a6c27ccbfafd1d09a5e088566",
+      "created_at": "2026-12-26T11:34:25.696473Z",
+      "cutoff": "2026-12-26T11:34:25.696468Z",
+      "deadline": "2026-12-26T17:30:00.000000Z",
+      "draft_id": "454dab23456780d679260cf5b13cd718c24cfff56f716d098bb70fc5c8badb82",
+      "event_id": "event:lnb:30172",
+      "event_revision": "5470a73648802520af405d43f873c59a97dc2c777092623a00cc89775572e89d",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-26T11:34:25.696450Z",
+          "event_id": "event:lnb:30172",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-27T17:30:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "lnb",
+      "locked_at": "2026-12-26T11:34:25.697180Z",
+      "model": "v1.5-2026-12",
+      "p_away": 0.24529999999999996,
+      "p_home": 0.7547,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-27T17:30:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "865aab2e5aa046fba1f0452618efaa50"
+      ],
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
