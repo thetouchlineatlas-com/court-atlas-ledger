@@ -80693,7 +80693,21 @@
       "snapshot_ids": [
         "5105abc876bc4ea6ae848d8ce0dcb122"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 88,
+          "brier": 0.14784024999999995,
+          "graded_at": "2026-12-27T15:35:11.186535Z",
+          "home_score": 105,
+          "includes_overtime": true,
+          "lock_id": "ea1bc830079564b5ff617f31f0a19f3c",
+          "log_loss": 0.48532033335762875,
+          "realm": "live",
+          "result_revision": "3d92ec7120cf793b1aa0b9204a508d953e58520b20fa61038ab41ea5b6dfd890",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
