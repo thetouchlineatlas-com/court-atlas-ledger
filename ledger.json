@@ -87871,6 +87871,252 @@
       ],
       "grades": [],
       "dispositions": []
+    },
+    {
+      "id": "ff42477df7413574880a10d4ceb56286",
+      "sha256": "ff42477df7413574880a10d4ceb56286ecd04fbcbd0af085a653b2cec793ccbd",
+      "created_at": "2026-12-28T17:35:01.455175Z",
+      "cutoff": "2026-12-28T17:35:01.455165Z",
+      "deadline": "2026-12-28T22:00:00.000000Z",
+      "draft_id": "2e5d990ef80a2737ec2d32e0e7cd35a885d04f7cef36b976d25f2a313db1d4a9",
+      "event_id": "event:espn-ncaa:401921752",
+      "event_revision": "5321f64e7860fe8b74f237f55902eda12ac3446220ce0ac6e5e0751d08af259f",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-28T17:35:01.455138Z",
+          "event_id": "event:espn-ncaa:401921752",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-29T22:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-28T17:35:01.488753Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.06269999999999998,
+      "p_home": 0.9373,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-29T22:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "d27b413e63134a72966e58b7f0abf7e9"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "5d823c98a0823aaa8cb6f89a03ca026e",
+      "sha256": "5d823c98a0823aaa8cb6f89a03ca026e0f26c6f5301f1f0a539b1c4673a639f3",
+      "created_at": "2026-12-28T17:35:01.492229Z",
+      "cutoff": "2026-12-28T17:35:01.492216Z",
+      "deadline": "2026-12-28T23:00:00.000000Z",
+      "draft_id": "91d98a0433aac217737377f19a42bc37b9bee1155e6a9e9b973e407dccb40103",
+      "event_id": "event:espn-ncaa:401906778",
+      "event_revision": "ee4d48156ccd848018a7921a23bae83f919c79ca721e85912ae5ca0bc5e7b2d8",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-28T17:35:01.492182Z",
+          "event_id": "event:espn-ncaa:401906778",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-29T23:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-28T17:35:01.493622Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.02849999999999997,
+      "p_home": 0.9715,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-29T23:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "d27b413e63134a72966e58b7f0abf7e9"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "e615d6c4fc164b96a20a23243d6832c0",
+      "sha256": "e615d6c4fc164b96a20a23243d6832c013a7e3ff2f9123fae63a09f3686fa83f",
+      "created_at": "2026-12-28T17:35:01.496290Z",
+      "cutoff": "2026-12-28T17:35:01.495900Z",
+      "deadline": "2026-12-28T23:00:00.000000Z",
+      "draft_id": "2e6819315051bfc9eab880bebc43c756b4518facf38ecc9e8fbe4385ce666201",
+      "event_id": "event:espn-ncaa:401926137",
+      "event_revision": "ae023cbbe467c26d5f3bbc2303f11e83b2b668d963a2f5bb8b1a25316b867cb7",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-28T17:35:01.495868Z",
+          "event_id": "event:espn-ncaa:401926137",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-29T23:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-28T17:35:01.497762Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.07940000000000003,
+      "p_home": 0.9206,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-29T23:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "d27b413e63134a72966e58b7f0abf7e9"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "e8d02af86afbb126941e32b2b770f0eb",
+      "sha256": "e8d02af86afbb126941e32b2b770f0eb541165074923d49394e0d62527b884ff",
+      "created_at": "2026-12-28T17:35:01.499648Z",
+      "cutoff": "2026-12-28T17:35:01.499638Z",
+      "deadline": "2026-12-28T23:00:00.000000Z",
+      "draft_id": "2c6aaec9477568e82f0b01ef0b1b10372ebbb6fd07bd62394b7d48baaf621d6f",
+      "event_id": "event:espn-ncaa:401921824",
+      "event_revision": "2d1f7847ff4a0b9922f27823a439429ebd35134783b8e72ce3800ebfd5d285a0",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-28T17:35:01.499609Z",
+          "event_id": "event:espn-ncaa:401921824",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-29T23:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-28T17:35:01.501174Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.09219999999999995,
+      "p_home": 0.9078,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-29T23:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "d27b413e63134a72966e58b7f0abf7e9"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "c83b178496253153cbe62379b2c2759f",
+      "sha256": "c83b178496253153cbe62379b2c2759f1a3317ddfc2e9bc23c77d8170836d88d",
+      "created_at": "2026-12-28T17:35:01.503215Z",
+      "cutoff": "2026-12-28T17:35:01.503205Z",
+      "deadline": "2026-12-28T23:00:00.000000Z",
+      "draft_id": "dee903aa18bf4c5f5c8e930563f775d97a5e981de6537d0d68e9011e6dfc2e13",
+      "event_id": "event:espn-ncaa:401918093",
+      "event_revision": "ee42f96b35e4f7d8bd6f4affdcc4127143f2ca98ca97c07f8efd1cd8a6d934b2",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-28T17:35:01.503177Z",
+          "event_id": "event:espn-ncaa:401918093",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-29T23:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-28T17:35:01.504543Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.33509999999999995,
+      "p_home": 0.6649,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-29T23:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "d27b413e63134a72966e58b7f0abf7e9"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "a46414f3f4f7b0a6d682aad84dcf13b1",
+      "sha256": "a46414f3f4f7b0a6d682aad84dcf13b1f1fe305fcbca2e2a1d9dc6e888ac961d",
+      "created_at": "2026-12-28T17:35:01.506620Z",
+      "cutoff": "2026-12-28T17:35:01.506610Z",
+      "deadline": "2026-12-28T23:30:00.000000Z",
+      "draft_id": "b45a49d4cedd7a0bf61639d92a7c8f7dfa22cdc2e88a2bc46f2d0f376d34f134",
+      "event_id": "event:espn-ncaa:401916302",
+      "event_revision": "6dd8968c5c195944d69b5e328282f7e3349c8b71d355a74f2871a0e70f4e1efc",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-28T17:35:01.506583Z",
+          "event_id": "event:espn-ncaa:401916302",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-29T23:30:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-28T17:35:01.507918Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.29159999999999997,
+      "p_home": 0.7084,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-29T23:30:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "d27b413e63134a72966e58b7f0abf7e9"
+      ],
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
