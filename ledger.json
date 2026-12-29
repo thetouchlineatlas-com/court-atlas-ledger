@@ -92049,6 +92049,277 @@
       ],
       "grades": [],
       "dispositions": []
+    },
+    {
+      "id": "0f96aa2a772bb7033fa86efac4542753",
+      "sha256": "0f96aa2a772bb7033fa86efac4542753a3d441beb303435c96f877174fe3056a",
+      "created_at": "2026-12-29T15:35:31.430239Z",
+      "cutoff": "2026-12-29T15:35:31.430231Z",
+      "deadline": "2026-12-29T19:45:00.000000Z",
+      "draft_id": "543dedbfed69b6266a5b862969b425d2be8d67f05d7ab5a6b46fa23a63a050e3",
+      "event_id": "event:euroleague:E2026_200",
+      "event_revision": "4a88d5bde58e4906731ef45215abf4aab81009ea26ad7d1aadaa2cafb5a2b3f0",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-29T15:35:31.430075Z",
+          "event_id": "event:euroleague:E2026_200",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "009f2f7b0bbf4125a16f8a0cb7355105",
+            "4712aad78d9740648651e5b53957add8"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:club:crvena-zvezda",
+              "event_id": "event:euroleague:E2026_200",
+              "home_id": "team:club:paris-basketball",
+              "league": "euroleague",
+              "milestone_id": "ab748cf5-a2a6-50a6-bbf0-919f72cf03fb",
+              "observed_at": "2026-12-29T15:35:30.997986Z",
+              "p_home": 0.5454545454545455,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "009f2f7b0bbf4125a16f8a0cb7355105",
+                "4712aad78d9740648651e5b53957add8"
+              ],
+              "source_event_id": "KXEUROLEAGUEGAME-26DEC301445CZVPAR",
+              "source_start_utc": "2026-12-30T19:45:00.000000Z",
+              "start_utc": "2026-12-30T19:45:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-30T19:45:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "euroleague",
+      "locked_at": "2026-12-29T15:35:31.432501Z",
+      "margin_home": 0.18,
+      "model": "v1.6-2026-12",
+      "p_away": 0.4982,
+      "p_home": 0.5018,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-30T19:45:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "009f2f7b0bbf4125a16f8a0cb7355105",
+        "4712aad78d9740648651e5b53957add8",
+        "7a87ecf65bb54bfbbc0102ea46e2e5c0"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "34b3ca117971a649568c6421a0edc1bd",
+      "sha256": "34b3ca117971a649568c6421a0edc1bd3dc66b6260885a5afa1820db18ebb3d3",
+      "created_at": "2026-12-29T15:35:31.434922Z",
+      "cutoff": "2026-12-29T15:35:31.434916Z",
+      "deadline": "2026-12-29T20:00:00.000000Z",
+      "draft_id": "d292058217e9f17df281fbbc678bff6837b5813d0663d046e58cc3cc21cc3860",
+      "event_id": "event:acb:105504",
+      "event_revision": "01ff9c9c47262850abd68b3f8e08b271c813d0bd412c38c592521448fbb17e84",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-29T15:35:31.434896Z",
+          "event_id": "event:acb:105504",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-30T20:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "acb",
+      "locked_at": "2026-12-29T15:35:31.436088Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.33089999999999997,
+      "p_home": 0.6691,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-30T20:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "bccefca0059946439e50b97f05373abd"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "c6f93dede37c0c861b547a3d913001fc",
+      "sha256": "c6f93dede37c0c861b547a3d913001fc1dbc1f420cc77218dd5f661bde8e374f",
+      "created_at": "2026-12-29T15:35:31.437834Z",
+      "cutoff": "2026-12-29T15:35:31.437829Z",
+      "deadline": "2026-12-29T20:00:00.000000Z",
+      "draft_id": "f7a7ba6cf3a32672db089f92a32ac9f36c8cae042e61b9715338ce6257b91889",
+      "event_id": "event:acb:105505",
+      "event_revision": "4f32b5dd25d8cdd6189e19ab5d0bd55ea6e81c1f53664abbd33cea3d8483b9d0",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-29T15:35:31.437810Z",
+          "event_id": "event:acb:105505",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-30T20:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "acb",
+      "locked_at": "2026-12-29T15:35:31.438887Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.30889999999999995,
+      "p_home": 0.6911,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-30T20:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "78f24cde88f749e7b309a193245a80b5"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "2e6e58f526aa30704687a4c0543fa3f6",
+      "sha256": "2e6e58f526aa30704687a4c0543fa3f65b217565c2d16fd38b3f0fc8baaa7426",
+      "created_at": "2026-12-29T15:35:31.440763Z",
+      "cutoff": "2026-12-29T15:35:31.440758Z",
+      "deadline": "2026-12-29T21:00:00.000000Z",
+      "draft_id": "199f09e811d16c5b62ef4f2929b7edffc7b7ac202e6b2a4f4990902cc04076cf",
+      "event_id": "event:espn-ncaa:401921891",
+      "event_revision": "24d471d747aece25ec5f0f3bb217cd0293a52f1daadbd96f641345b8ccdfd0ca",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-29T15:35:31.440739Z",
+          "event_id": "event:espn-ncaa:401921891",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-30T21:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-29T15:35:31.442107Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.20209999999999995,
+      "p_home": 0.7979,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-30T21:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "91f5a71d851a47a38b08771f5f45195b"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "df705cd19d374a5d2eef29d8ce9b62e3",
+      "sha256": "df705cd19d374a5d2eef29d8ce9b62e31c1f1cda3677a5c094d5af05bc88afe9",
+      "created_at": "2026-12-29T15:35:31.443601Z",
+      "cutoff": "2026-12-29T15:35:31.443595Z",
+      "deadline": "2026-12-29T21:00:00.000000Z",
+      "draft_id": "6adfebd2d734176e6580bcd1c0ef1a976fd2564a10cd762f6c41eed8b7002085",
+      "event_id": "event:espn-ncaa:401920580",
+      "event_revision": "d414c1cf2648acd1ee96ea78f5d15dbdf621dd8ef11edebc1bc92fee26ddb78b",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-29T15:35:31.443576Z",
+          "event_id": "event:espn-ncaa:401920580",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-30T21:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-29T15:35:31.444424Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.5357000000000001,
+      "p_home": 0.4643,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-30T21:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "91f5a71d851a47a38b08771f5f45195b"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "d752a19f0ebe55148d809197709711f6",
+      "sha256": "d752a19f0ebe55148d809197709711f609255a8c867cefa76fbb7736d4df0711",
+      "created_at": "2026-12-29T15:35:31.445800Z",
+      "cutoff": "2026-12-29T15:35:31.445794Z",
+      "deadline": "2026-12-29T21:00:00.000000Z",
+      "draft_id": "2b5b50826d798a1d33f2371bc6df082df18b18f8a4f0111db04f605879dba342",
+      "event_id": "event:espn-ncaa:401918096",
+      "event_revision": "385ab27e66855269e7c92cd718dea4057a62eb9cbda66efedfc7ab6035730da0",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-29T15:35:31.445775Z",
+          "event_id": "event:espn-ncaa:401918096",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-30T21:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-29T15:35:31.446855Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.28059999999999996,
+      "p_home": 0.7194,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-30T21:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "91f5a71d851a47a38b08771f5f45195b"
+      ],
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
