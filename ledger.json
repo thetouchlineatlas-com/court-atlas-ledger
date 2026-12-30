@@ -89867,7 +89867,21 @@
       "snapshot_ids": [
         "d27b413e63134a72966e58b7f0abf7e9"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 84,
+          "brier": 0.06340324000000001,
+          "graded_at": "2026-12-30T07:34:33.156965Z",
+          "home_score": 85,
+          "includes_overtime": true,
+          "lock_id": "a1fc86c6b226b874a6368c1c87215f8c",
+          "log_loss": 0.29008495706809134,
+          "realm": "live",
+          "result_revision": "784f409b13f9bf87cceb39ceef76c755c6f0fc246d3af8229a78f7c3e12d71c7",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -89908,7 +89922,21 @@
       "snapshot_ids": [
         "d27b413e63134a72966e58b7f0abf7e9"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 98,
+          "brier": 0.56821444,
+          "graded_at": "2026-12-30T07:34:33.157870Z",
+          "home_score": 95,
+          "includes_overtime": true,
+          "lock_id": "387e51388cc481ceb92bc83ecd137a46",
+          "log_loss": 1.401611065231784,
+          "realm": "live",
+          "result_revision": "7f42d777001b885422304200efb75079095adc1c5cd4260182498e4268ca1d57",
+          "supersedes_grade": null,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -91802,7 +91830,23 @@
         "bde1e7c649ed42c5b68948ec1ead3c8a"
       ],
       "total_points": 224.1,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 113,
+          "brier": 0.24245775999999994,
+          "graded_at": "2026-12-30T07:34:33.155753Z",
+          "home_score": 131,
+          "includes_overtime": true,
+          "lock_id": "8962d69907720b03f452f06adbf24e0d",
+          "log_loss": 0.6780615431419044,
+          "margin_abs_error": 18.24,
+          "realm": "live",
+          "result_revision": "ae5e9d710c634363668238d0c9d14737e5b8767ce01d99e97ce4a3844019d847",
+          "supersedes_grade": null,
+          "total_abs_error": 19.900000000000006,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -94247,6 +94291,48 @@
         "fdad3c05cbaf46eb8823360a5c145e20"
       ],
       "total_points": 225.0,
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "e1389c4364c47ad57e7bf75690678a22",
+      "sha256": "e1389c4364c47ad57e7bf75690678a22387ed6804941750c3449c20f318e366f",
+      "created_at": "2026-12-30T07:34:33.052468Z",
+      "cutoff": "2026-12-30T07:34:33.052460Z",
+      "deadline": "2026-12-30T13:00:00.000000Z",
+      "draft_id": "86eadf9f035c3b1c4f3403152e8c25ca741d71e6e53e1538258fc321543b094d",
+      "event_id": "event:bbl:2006961",
+      "event_revision": "f42b6cce56fcad2897f8baba5e6ff5a68005f328378abd49d1eb47115c2bd85d",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-30T07:34:33.052438Z",
+          "event_id": "event:bbl:2006961",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-31T13:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "bbl",
+      "locked_at": "2026-12-30T07:34:33.055862Z",
+      "margin_home": 3.37,
+      "model": "v1.6-2026-12",
+      "p_away": 0.3788,
+      "p_home": 0.6212,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-31T13:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "55b8d79dd4b14591ac838d126d0ca702"
+      ],
       "grades": [],
       "dispositions": []
     }
