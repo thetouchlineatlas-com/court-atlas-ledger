@@ -94335,6 +94335,139 @@
       ],
       "grades": [],
       "dispositions": []
+    },
+    {
+      "id": "d2a21862d23bc0a05b7256a765b1e254",
+      "sha256": "d2a21862d23bc0a05b7256a765b1e254cc4e75f16689664f3e0f5069c43339ae",
+      "created_at": "2026-12-30T17:35:44.097448Z",
+      "cutoff": "2026-12-30T17:35:44.097432Z",
+      "deadline": "2026-12-30T18:00:00.000000Z",
+      "draft_id": "40fea8b3a6d2cdd427b0f64875bdd728762e30dd5780fc83ae57b6d5edbbd85c",
+      "event_id": "event:espn-nba:401910226",
+      "event_revision": "f64029537280d5837ba33db635d7defc9d4141c6208b2815f74a8ca0fe6f449a",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 0.0,
+            "players": []
+          },
+          "delta_logit": 0.0,
+          "home": {
+            "loss": 0.0,
+            "players": []
+          },
+          "pending": [
+            "Charlotte Hornets",
+            "San Antonio Spurs"
+          ],
+          "ready": false,
+          "report": {
+            "published_utc": "2026-12-30T17:15:00Z",
+            "snapshot_id": "e66b45e845c0431aa383776b0873069e",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_15PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": -4.85,
+        "market": {
+          "captured_at": "2026-12-30T17:35:44.093792Z",
+          "event_id": "event:espn-nba:401910226",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "cf1bda5665004d22bb1d021c85195292",
+            "e52037fe92e04ffd800a10dedc320595"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:24",
+              "event_id": "event:espn-nba:401910226",
+              "home_id": "team:espn-nba:30",
+              "league": "nba",
+              "milestone_id": "35910da0-e18a-5990-91cf-380255af6d8d",
+              "observed_at": "2026-12-30T17:35:43.470488Z",
+              "p_home": 0.255,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "e52037fe92e04ffd800a10dedc320595",
+                "cf1bda5665004d22bb1d021c85195292"
+              ],
+              "source_event_id": "KXNBAGAME-26DEC31SASCHA",
+              "source_start_utc": "2026-12-31T18:00:00.000000Z",
+              "start_utc": "2026-12-31T18:00:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2026-12-31T18:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        },
+        "p_home_elo": 0.3519
+      },
+      "league": "nba",
+      "locked_at": "2026-12-30T17:35:44.099851Z",
+      "margin_home": -4.85,
+      "model": "v1.6-2026-12",
+      "p_away": 0.6481,
+      "p_home": 0.3519,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-31T18:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "ae6753bdad9649c785748920c7c2d65d",
+        "cf1bda5665004d22bb1d021c85195292",
+        "e52037fe92e04ffd800a10dedc320595",
+        "e66b45e845c0431aa383776b0873069e"
+      ],
+      "total_points": 212.7,
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "1dedf556605ae2d75f74552e11c88a10",
+      "sha256": "1dedf556605ae2d75f74552e11c88a10ac0447e101acf25713146d45027d24f4",
+      "created_at": "2026-12-30T17:35:44.102737Z",
+      "cutoff": "2026-12-30T17:35:44.102729Z",
+      "deadline": "2026-12-30T22:00:00.000000Z",
+      "draft_id": "04c16997492048130f27dd1a2dcc4ccaf384311912b58d07a7eb588f6d1290c0",
+      "event_id": "event:espn-ncaa:401920582",
+      "event_revision": "7c439e812d2475153c9571ff803b281d99c88b17f8d4f36ef907f3ed998ebe14",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2026-12-30T17:35:44.102703Z",
+          "event_id": "event:espn-ncaa:401920582",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2026-12-31T22:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2026-12-30T17:35:44.104043Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.35219999999999996,
+      "p_home": 0.6478,
+      "realm": "live",
+      "scheduled_start_at_lock": "2026-12-31T22:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "3c6b8e5dc7614850b710500a9aebac7c"
+      ],
+      "grades": [],
+      "dispositions": []
     }
   ],
   "corrections": [
