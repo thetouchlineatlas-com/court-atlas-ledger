@@ -94482,7 +94482,23 @@
         "fdad3c05cbaf46eb8823360a5c145e20"
       ],
       "total_points": 222.4,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 117,
+          "brier": 0.24671089000000004,
+          "graded_at": "2026-12-31T05:34:34.163920Z",
+          "home_score": 123,
+          "includes_overtime": true,
+          "lock_id": "4c21d05581d096db921ef0225f9457d2",
+          "log_loss": 0.6865688651998229,
+          "margin_abs_error": 5.1899999999999995,
+          "realm": "live",
+          "result_revision": "6942439d8beb2a8431cff381cfeff1102c1643f99a7386ec7811cbc2cf37d843",
+          "supersedes_grade": null,
+          "total_abs_error": 17.599999999999994,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -94660,7 +94676,23 @@
         "fdad3c05cbaf46eb8823360a5c145e20"
       ],
       "total_points": 223.1,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 115,
+          "brier": 0.15171025000000002,
+          "graded_at": "2026-12-31T05:34:34.166042Z",
+          "home_score": 111,
+          "includes_overtime": true,
+          "lock_id": "fa1ccd47c0d715a1071858a33305782a",
+          "log_loss": 0.49347698543137763,
+          "margin_abs_error": 0.07000000000000028,
+          "realm": "live",
+          "result_revision": "0587c50121c1060665f9501cb5c350e72ccda074cda8373cf60732f70f57b780",
+          "supersedes_grade": null,
+          "total_abs_error": 2.9000000000000057,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -94802,7 +94834,23 @@
         "fdad3c05cbaf46eb8823360a5c145e20"
       ],
       "total_points": 225.0,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 105,
+          "brier": 0.5391964899999999,
+          "graded_at": "2026-12-31T05:34:34.167040Z",
+          "home_score": 106,
+          "includes_overtime": true,
+          "lock_id": "036146671d8809ae903db8826381176e",
+          "log_loss": 1.3253874262163692,
+          "margin_abs_error": 7.99,
+          "realm": "live",
+          "result_revision": "cb4ca5494818dc001db30bd5a824c79755b9048a2947adac0b8efb238e270642",
+          "supersedes_grade": null,
+          "total_abs_error": 14.0,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
