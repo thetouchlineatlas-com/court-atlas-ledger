@@ -96302,7 +96302,23 @@
         "d2acc698fb89484198c0cd8a9ea4b1ae"
       ],
       "total_points": 212.1,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 104,
+          "brier": 0.18619225,
+          "graded_at": "2027-01-02T03:34:39.782369Z",
+          "home_score": 119,
+          "includes_overtime": true,
+          "lock_id": "362995697cd2400b73ceca26fcd53c5a",
+          "log_loss": 0.5647539657915464,
+          "margin_abs_error": 12.11,
+          "realm": "live",
+          "result_revision": "106f0dbc0910b90535ce5e796d0b05ae215a48e180f557409c540f1be937b027",
+          "supersedes_grade": null,
+          "total_abs_error": 10.900000000000006,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -96432,7 +96448,23 @@
         "d2acc698fb89484198c0cd8a9ea4b1ae"
       ],
       "total_points": 222.8,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 95,
+          "brier": 0.11943936000000001,
+          "graded_at": "2027-01-02T03:34:39.785572Z",
+          "home_score": 130,
+          "includes_overtime": true,
+          "lock_id": "ec23684e60915e36f36415457572ad69",
+          "log_loss": 0.4240364936935998,
+          "margin_abs_error": 29.240000000000002,
+          "realm": "live",
+          "result_revision": "29fca0bd3c9fafcf62371febfb4fd451b45acf415be520da7a0e6f21535ac276",
+          "supersedes_grade": null,
+          "total_abs_error": 2.1999999999999886,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -96546,7 +96578,23 @@
         "d2acc698fb89484198c0cd8a9ea4b1ae"
       ],
       "total_points": 225.6,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 113,
+          "brier": 0.07070281000000002,
+          "graded_at": "2027-01-02T03:34:39.786586Z",
+          "home_score": 101,
+          "includes_overtime": true,
+          "lock_id": "14694cc07802c8e19ec83aa885145b63",
+          "log_loss": 0.30911001986540143,
+          "margin_abs_error": 5.03,
+          "realm": "live",
+          "result_revision": "c0d2e4775f7eac70bdd79dd0e1c1d2cd8633dc671aaa3e2c4a70583001324ea0",
+          "supersedes_grade": null,
+          "total_abs_error": 11.599999999999994,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -100281,5 +100329,18 @@
       "event_revision": "218ed66c1f48206ba1c21f9db8c31f8204705a14ba119e569d6584f2a4721a90"
     }
   ],
-  "tipoff_changes": []
+  "tipoff_changes": [
+    {
+      "lock_id": "eff7e4a1e6fe161035110e7b323f253c",
+      "event_id": "event:espn-ncaa:401918106",
+      "league": "ncaa",
+      "kind": "tipoff_moved",
+      "at": "2027-01-02T03:33:06.065130Z",
+      "audit_seq": 113347,
+      "audit_sha256": "e3d2c5719f01e6d72a14c9e33d36eef0b742678353399172303f3f8e5fd88223",
+      "old_start": "2027-01-02T20:30:00.000000Z",
+      "new_start": "2027-01-03T01:30:00.000000Z",
+      "event_revision": "ac3932accab976d762e4d80bffd1cb929254f317d18949e12e995cf96660f140"
+    }
+  ]
 }
