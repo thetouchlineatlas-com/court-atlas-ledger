@@ -97103,7 +97103,22 @@
       "snapshot_ids": [
         "e92f4f0a9bc845528fce541f1ff77c98"
       ],
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 68,
+          "brier": 0.014113440000000003,
+          "graded_at": "2027-01-02T17:34:42.948543Z",
+          "home_score": 85,
+          "includes_overtime": true,
+          "lock_id": "fa65df36a29ae7ebaabbc7e9e5367155",
+          "log_loss": 0.12647066405394902,
+          "margin_abs_error": 2.0199999999999996,
+          "realm": "live",
+          "result_revision": "e11f422e7eb105e2b3f75193a33d51c8002ed59fffb403fa6261fe0796371739",
+          "supersedes_grade": null,
+          "y": 1
+        }
+      ],
       "dispositions": []
     },
     {
@@ -100788,6 +100803,47 @@
       "p_home": 0.4611,
       "realm": "live",
       "scheduled_start_at_lock": "2027-01-03T19:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "0a85468f09064f678dfec5c7c4e4418e"
+      ],
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "38a6b32cc2a95668838105101409323d",
+      "sha256": "38a6b32cc2a95668838105101409323dca77babd1f67880d1b2002c36d6e10e0",
+      "created_at": "2027-01-02T17:34:42.854115Z",
+      "cutoff": "2027-01-02T17:34:42.854108Z",
+      "deadline": "2027-01-02T22:00:00.000000Z",
+      "draft_id": "569522350345f8b6b9d250f5f4241bf1c45c00e746aabbe93c847c8a187f8043",
+      "event_id": "event:espn-ncaa:401920587",
+      "event_revision": "8f53625c2bef31104269698a627df6415f3cbf56ea2fff6b862dc8ae57f54806",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "market": {
+          "captured_at": "2027-01-02T17:34:42.854084Z",
+          "event_id": "event:espn-ncaa:401920587",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [],
+          "source_count": 0,
+          "sources": [],
+          "spread_home_line": null,
+          "start_utc": "2027-01-03T22:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        }
+      },
+      "league": "ncaa",
+      "locked_at": "2027-01-02T17:34:42.857760Z",
+      "model": "v1.6-2026-12",
+      "p_away": 0.777,
+      "p_home": 0.223,
+      "realm": "live",
+      "scheduled_start_at_lock": "2027-01-03T22:00:00.000000Z",
       "schema": "1",
       "snapshot_ids": [
         "0a85468f09064f678dfec5c7c4e4418e"
