@@ -96156,7 +96156,23 @@
         "c4534c5b8ccd426da93644e92b16eef9"
       ],
       "total_points": 221.7,
-      "grades": [],
+      "grades": [
+        {
+          "away_score": 120,
+          "brier": 0.022141439999999995,
+          "graded_at": "2027-01-02T01:34:20.775711Z",
+          "home_score": 101,
+          "includes_overtime": true,
+          "lock_id": "dbdcf1d54a8576872b0f0cbbaaf38f41",
+          "log_loss": 0.16110816039475717,
+          "margin_abs_error": 5.92,
+          "realm": "live",
+          "result_revision": "58fb49e47cb08ab25ebed742de3937c5e2ff965e512c050942827741ee6cce80",
+          "supersedes_grade": null,
+          "total_abs_error": 0.6999999999999886,
+          "y": 0
+        }
+      ],
       "dispositions": []
     },
     {
@@ -99811,6 +99827,389 @@
         "dbfa9a27640442509e60614f85fdfe1f"
       ],
       "total_points": 225.4,
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "e2e9715f23ae7d59a8ffdafa01ac25c5",
+      "sha256": "e2e9715f23ae7d59a8ffdafa01ac25c50a655c15e36993a415b2f2bbceaf44fb",
+      "created_at": "2027-01-02T01:34:20.668623Z",
+      "cutoff": "2027-01-02T01:34:20.668611Z",
+      "deadline": "2027-01-02T02:00:00.000000Z",
+      "draft_id": "60532543e7d6974643a7315efd09d26184d82da4c70f4747596bd1bb52ea8ab4",
+      "event_id": "event:espn-nba:401910249",
+      "event_revision": "f8766dfbeb77dac8c1c1660e04036a704917f3fd29a2bec3a9ac7815a8421dc2",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 24.268,
+            "players": [
+              {
+                "loss": 10.249,
+                "name": "Hunter, De'Andre",
+                "p_absent": 0.485,
+                "share": 0.9,
+                "status": "Questionable",
+                "value": 23.48
+              },
+              {
+                "loss": 7.139,
+                "name": "Black, Leaky",
+                "p_absent": 0.989,
+                "share": 0.6,
+                "status": "Out",
+                "value": 12.03
+              },
+              {
+                "loss": 6.88,
+                "name": "Vincent, Gabe",
+                "p_absent": 0.989,
+                "share": 0.9,
+                "status": "Out",
+                "value": 7.73
+              },
+              {
+                "name": "Simmons, Ben",
+                "note": "no_stats_this_season",
+                "p_absent": 0.989,
+                "status": "Out"
+              }
+            ]
+          },
+          "delta_logit": 0.05635,
+          "home": {
+            "loss": 8.168,
+            "players": [
+              {
+                "loss": 8.168,
+                "name": "Brooks, Dillon",
+                "p_absent": 0.989,
+                "share": 0.3,
+                "status": "Out",
+                "value": 27.53
+              },
+              {
+                "loss": 0.0,
+                "name": "Peat, Koa",
+                "p_absent": 0.989,
+                "share": 0.0,
+                "status": "Out",
+                "value": 3.79
+              },
+              {
+                "name": "Williams, Mark",
+                "note": "no_stats_this_season",
+                "p_absent": 0.989,
+                "status": "Out"
+              }
+            ]
+          },
+          "pending": [],
+          "ready": true,
+          "report": {
+            "published_utc": "2027-01-02T01:15:00Z",
+            "snapshot_id": "ad72edbdd6cd433f857ff96998d5d470",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": 12.93,
+        "market": {
+          "captured_at": "2027-01-02T01:34:20.666114Z",
+          "event_id": "event:espn-nba:401910249",
+          "p_home": 0.845,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "7d493abf261d46b2a9a353a09c41d435",
+            "830240ba633c455dbbde68a4d64ade3f",
+            "ebcf235276734ed39d0140725752d2bd"
+          ],
+          "source_count": 5,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:23",
+              "event_id": "event:espn-nba:401910249",
+              "home_id": "team:espn-nba:21",
+              "league": "nba",
+              "observed_at": "2027-01-02T01:34:20.647373Z",
+              "p_home": 0.8446866485013623,
+              "provider": "draftkings",
+              "provider_updated_at": "2027-01-02T01:33:33Z",
+              "snapshot_ids": [
+                "ebcf235276734ed39d0140725752d2bd"
+              ],
+              "source_event_id": "4689bc57e22f0b88c6634d587940099d",
+              "source_start_utc": "2027-01-03T02:10:00.000000Z",
+              "spread_home": -12.5,
+              "start_utc": "2027-01-03T02:00:00.000000Z",
+              "total_line": 224.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:espn-nba:23",
+              "event_id": "event:espn-nba:401910249",
+              "home_id": "team:espn-nba:21",
+              "league": "nba",
+              "milestone_id": "f53367ce-c05b-5afd-8563-88a29886498d",
+              "observed_at": "2027-01-02T01:34:20.288964Z",
+              "p_home": 0.845,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "7d493abf261d46b2a9a353a09c41d435",
+                "830240ba633c455dbbde68a4d64ade3f"
+              ],
+              "source_event_id": "KXNBAGAME-27JAN02SACPHX",
+              "source_start_utc": "2027-01-03T02:00:00.000000Z",
+              "start_utc": "2027-01-03T02:00:00.000000Z",
+              "transport": "kalshi"
+            },
+            {
+              "away_id": "team:espn-nba:23",
+              "event_id": "event:espn-nba:401910249",
+              "home_id": "team:espn-nba:21",
+              "league": "nba",
+              "observed_at": "2027-01-02T01:34:20.647373Z",
+              "p_home": 0.849933598937583,
+              "provider": "fanduel",
+              "provider_updated_at": "2027-01-02T01:33:56Z",
+              "snapshot_ids": [
+                "ebcf235276734ed39d0140725752d2bd"
+              ],
+              "source_event_id": "4689bc57e22f0b88c6634d587940099d",
+              "source_start_utc": "2027-01-03T02:10:00.000000Z",
+              "spread_home": -12.5,
+              "start_utc": "2027-01-03T02:00:00.000000Z",
+              "total_line": 223.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:espn-nba:23",
+              "event_id": "event:espn-nba:401910249",
+              "home_id": "team:espn-nba:21",
+              "league": "nba",
+              "observed_at": "2027-01-02T01:34:20.647373Z",
+              "p_home": 0.8519003931847969,
+              "provider": "betmgm",
+              "provider_updated_at": "2027-01-02T01:33:33Z",
+              "snapshot_ids": [
+                "ebcf235276734ed39d0140725752d2bd"
+              ],
+              "source_event_id": "4689bc57e22f0b88c6634d587940099d",
+              "source_start_utc": "2027-01-03T02:10:00.000000Z",
+              "spread_home": -12.5,
+              "start_utc": "2027-01-03T02:00:00.000000Z",
+              "total_line": 224.5,
+              "transport": "odds-api"
+            },
+            {
+              "away_id": "team:espn-nba:23",
+              "event_id": "event:espn-nba:401910249",
+              "home_id": "team:espn-nba:21",
+              "league": "nba",
+              "observed_at": "2027-01-02T01:34:20.647373Z",
+              "p_home": 0.8415147265077139,
+              "provider": "betrivers",
+              "provider_updated_at": "2027-01-02T01:33:35Z",
+              "snapshot_ids": [
+                "ebcf235276734ed39d0140725752d2bd"
+              ],
+              "source_event_id": "4689bc57e22f0b88c6634d587940099d",
+              "source_start_utc": "2027-01-03T02:10:00.000000Z",
+              "spread_home": -12.5,
+              "start_utc": "2027-01-03T02:00:00.000000Z",
+              "total_line": 223.5,
+              "transport": "odds-api"
+            }
+          ],
+          "spread_home_line": -12.5,
+          "start_utc": "2027-01-03T02:00:00.000000Z",
+          "status": "available",
+          "total_line": 224.0
+        },
+        "p_home_elo": 0.853
+      },
+      "league": "nba",
+      "locked_at": "2027-01-02T01:34:20.670707Z",
+      "margin_home": 13.25,
+      "model": "v1.6-2026-12",
+      "over_under": {
+        "line": 224.0,
+        "mean": 226.1,
+        "p_over": 0.5338,
+        "p_push": 0.021,
+        "p_under": 0.4451,
+        "residuals": 800,
+        "rule": "F-03",
+        "sigma": 18.84
+      },
+      "p_away": 0.1401,
+      "p_home": 0.8599,
+      "realm": "live",
+      "scheduled_start_at_lock": "2027-01-03T02:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "1b62b588ba804408a3262b8d8dde0515",
+        "7d493abf261d46b2a9a353a09c41d435",
+        "830240ba633c455dbbde68a4d64ade3f",
+        "ad72edbdd6cd433f857ff96998d5d470",
+        "ebcf235276734ed39d0140725752d2bd"
+      ],
+      "total_points": 226.1,
+      "grades": [],
+      "dispositions": []
+    },
+    {
+      "id": "e6732e99ca5f9c47c9ff0a4b890099a6",
+      "sha256": "e6732e99ca5f9c47c9ff0a4b890099a65c021d5357a2d80dc05730d33ebe75cf",
+      "created_at": "2027-01-02T01:34:20.677932Z",
+      "cutoff": "2027-01-02T01:34:20.677918Z",
+      "deadline": "2027-01-02T03:00:00.000000Z",
+      "draft_id": "a4e4ea2e9183d0c7bcbd7be0162771c23b8cc0b24c4c27ef4d873304b1bc615f",
+      "event_id": "event:espn-nba:401910250",
+      "event_revision": "32b557b6a50680cd868d31f1171ce5efc12d60b132b5cefecd7c76eb7b6bf418",
+      "external_publication": null,
+      "horizon": "early",
+      "inputs": {
+        "availability": {
+          "away": {
+            "loss": 0.0,
+            "players": []
+          },
+          "delta_logit": -0.07073,
+          "home": {
+            "loss": 20.209,
+            "players": [
+              {
+                "loss": 13.431,
+                "name": "Morant, Ja",
+                "p_absent": 0.485,
+                "share": 0.9,
+                "status": "Questionable",
+                "value": 30.77
+              },
+              {
+                "loss": 3.592,
+                "name": "Kent, Jayson",
+                "p_absent": 0.485,
+                "share": 0.9,
+                "status": "Questionable",
+                "value": 8.23
+              },
+              {
+                "loss": 1.94,
+                "name": "Youngblood, Chris",
+                "p_absent": 0.989,
+                "share": 0.3,
+                "status": "Out",
+                "value": 6.54
+              },
+              {
+                "loss": 0.824,
+                "name": "Carlson, Branden",
+                "p_absent": 0.485,
+                "share": 0.3,
+                "status": "Questionable",
+                "value": 5.66
+              },
+              {
+                "loss": 0.422,
+                "name": "Tonje, John",
+                "p_absent": 0.485,
+                "share": 0.2,
+                "status": "Questionable",
+                "value": 4.35
+              },
+              {
+                "loss": 0.0,
+                "name": "Krejci, Vit",
+                "p_absent": 0.989,
+                "share": 0.0,
+                "status": "Out",
+                "value": 7.31
+              },
+              {
+                "name": "Sharpe, Shaedon",
+                "note": "no_stats_this_season",
+                "p_absent": 0.989,
+                "status": "Out"
+              },
+              {
+                "name": "Yang, Hansen",
+                "note": "no_stats_this_season",
+                "p_absent": 0.485,
+                "status": "Questionable"
+              }
+            ]
+          },
+          "pending": [
+            "Boston Celtics"
+          ],
+          "ready": false,
+          "report": {
+            "published_utc": "2027-01-02T01:15:00Z",
+            "snapshot_id": "ad72edbdd6cd433f857ff96998d5d470",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15PM.pdf"
+          },
+          "status": "applied"
+        },
+        "margin_home_elo": -7.44,
+        "market": {
+          "captured_at": "2027-01-02T01:34:20.675060Z",
+          "event_id": "event:espn-nba:401910250",
+          "p_home": null,
+          "rejected": [],
+          "schema": "court-market-v1",
+          "snapshot_ids": [
+            "7d493abf261d46b2a9a353a09c41d435",
+            "830240ba633c455dbbde68a4d64ade3f"
+          ],
+          "source_count": 1,
+          "sources": [
+            {
+              "away_id": "team:espn-nba:2",
+              "event_id": "event:espn-nba:401910250",
+              "home_id": "team:espn-nba:22",
+              "league": "nba",
+              "milestone_id": "dc930536-2252-58a9-bb9b-5347c8eb9680",
+              "observed_at": "2027-01-02T01:34:20.288964Z",
+              "p_home": 0.3990147783251231,
+              "provider": "kalshi",
+              "snapshot_ids": [
+                "7d493abf261d46b2a9a353a09c41d435",
+                "830240ba633c455dbbde68a4d64ade3f"
+              ],
+              "source_event_id": "KXNBAGAME-27JAN02BOSPOR",
+              "source_start_utc": "2027-01-03T03:00:00.000000Z",
+              "start_utc": "2027-01-03T03:00:00.000000Z",
+              "transport": "kalshi"
+            }
+          ],
+          "spread_home_line": null,
+          "start_utc": "2027-01-03T03:00:00.000000Z",
+          "status": "insufficient_sources",
+          "total_line": null
+        },
+        "p_home_elo": 0.2447
+      },
+      "league": "nba",
+      "locked_at": "2027-01-02T01:34:20.679333Z",
+      "margin_home": -7.85,
+      "model": "v1.6-2026-12",
+      "p_away": 0.7681,
+      "p_home": 0.2319,
+      "realm": "live",
+      "scheduled_start_at_lock": "2027-01-03T03:00:00.000000Z",
+      "schema": "1",
+      "snapshot_ids": [
+        "1b62b588ba804408a3262b8d8dde0515",
+        "7d493abf261d46b2a9a353a09c41d435",
+        "830240ba633c455dbbde68a4d64ade3f",
+        "ad72edbdd6cd433f857ff96998d5d470"
+      ],
+      "total_points": 216.8,
       "grades": [],
       "dispositions": []
     }
